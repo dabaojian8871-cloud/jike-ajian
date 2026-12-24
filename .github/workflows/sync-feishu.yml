@@ -1,9 +1,7 @@
 name: 同步飞书多维表格
 
 on:
-  schedule:
-    - cron: "17 * * * *" # 每小时同步一次
-  workflow_dispatch: {} # 也可以手动点运行立刻同步
+  workflow_dispatch: {} # 只手动点运行同步，不定时自动检查
 
 permissions:
   contents: write
