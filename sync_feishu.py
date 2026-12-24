@@ -35,9 +35,16 @@ def call(method, path, token=None, body=None):
 
 
 def tenant_token(app_id, app_secret):
-    data = call("POST", "/auth/v3/tenant_access_token/internal",
-                body={"app_id": app_id, "app_secret": app_secret})
-    return data["tenant_access_token"]
+    # 这个接口的 token 在响应顶层，不在 data 里，不能走 call()
+    req = urllib.request.Request(API + "/auth/v3/tenant_access_token/internal", method="POST")
+    req.add_header("Content-Type", "application/json; charset=utf-8")
+    body = json.dumps({"app_id": app_id, "app_secret": app_secret}).encode()
+    with urllib.request.urlopen(req, data=body, timeout=30) as resp:
+        payload = json.loads(resp.read().decode())
+    if payload.get("code") != 0 or not payload.get("tenant_access_token"):
+        raise RuntimeError(
+            f"获取 tenant_access_token 失败: code={payload.get('code')} msg={payload.get('msg')}")
+    return payload["tenant_access_token"]
 
 
 def list_records(token, base_token, table_id):
@@ -136,10 +143,10 @@ def main():
     parser.add_argument("--icons-dir", default="icons")
     args = parser.parse_args()
 
-    app_id = os.environ.get("FEISHU_APP_ID", "")
-    app_secret = os.environ.get("FEISHU_APP_SECRET", "")
-    base_token = os.environ.get("FEISHU_BASE_TOKEN", "")
-    table_id = os.environ.get("FEISHU_TABLE_ID", "")
+    app_id = os.environ.get("FEISHU_APP_ID", "").strip()
+    app_secret = os.environ.get("FEISHU_APP_SECRET", "").strip()
+    base_token = os.environ.get("FEISHU_BASE_TOKEN", "").strip()
+    table_id = os.environ.get("FEISHU_TABLE_ID", "").strip()
     missing = [k for k, v in [("FEISHU_APP_ID", app_id), ("FEISHU_APP_SECRET", app_secret),
                               ("FEISHU_BASE_TOKEN", base_token), ("FEISHU_TABLE_ID", table_id)] if not v]
     if missing:
