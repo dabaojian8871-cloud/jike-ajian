@@ -183,13 +183,12 @@ function render(){
     <section class="section"><div class="section-head"><h2>今日热度</h2></div>
       <div class="hotband">${hot.map((a,i)=>`<div class="hotitem" onclick="openApp('${esc(a.id)}')"><span class="rank">${i+1}</span>${iconHtml(a)}<div class="nm">${esc(a.name)}</div></div>`).join("")}</div>
     </section>
-    <section class="section"><div class="section-head"><h2>应用库</h2><span class="spacer"></span>${sortBtns()}</div>
+    <section class="section" id="results"><div class="section-head"><h2>应用库</h2><span class="spacer"></span>${sortBtns()}</div>
       ${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">没找到这个应用，换个关键词试试</div>`}
     </section>
     <section class="section"><div class="section-head"><h2>自签教程</h2></div>
       ${TUTORIALS.map(t=>`<div class="tut" onclick="toast('教程视频在抖音 / B站「极客阿见」')"><div><b>${t[0]}</b><p>${t[1]}</p></div></div>`).join("")}
     </section>`;
-    const q=$("#q");if(q&&query){q.focus();q.setSelectionRange(q.value.length,q.value.length)}
   }else if(tab==="catalog"&&!currentCat){
     const cats=DATA.categories&&DATA.categories.length?DATA.categories:[...new Set(apps.map(a=>a.category))];
     main.innerHTML=`<section class="hero"><h1>分类</h1><p>共 ${apps.length} 款应用</p></section>
@@ -198,7 +197,7 @@ function render(){
     const list=sortedApps(filtered(apps.filter(a=>a.category===currentCat)));
     main.innerHTML=`<section class="hero"><h1>${esc(currentCat)}</h1><p><a href="#" onclick="openCat(null);return false">← 全部分类</a></p>
       <div class="search"><span>⌕</span><input id="q" placeholder="在这个分类里搜索" value="${esc(query)}" oninput="setQuery(this.value,this)" oncompositionstart="composing=true" oncompositionend="composing=false;setQuery(this.value,this)"></div></section>
-    <section class="section"><div class="section-head"><h2>${list.length} 款</h2><span class="spacer"></span>${sortBtns()}</div>
+    <section class="section" id="results"><div class="section-head"><h2>${list.length} 款</h2><span class="spacer"></span>${sortBtns()}</div>
       ${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">这个分类里没找到</div>`}</section>`;
   }else if(tab==="topics"&&currentTopic===null){
     main.innerHTML=`<section class="hero"><h1>专题</h1><p>按场景整理好的合集</p></section>
@@ -216,13 +215,22 @@ function render(){
 }
 function setTab(k){tab=k;query="";if(k!=="catalog")currentCat=null;if(k!=="topics")currentTopic=null;render();window.scrollTo(0,0)}
 let composing=false;
-function setQuery(v,el){
+function setQuery(v){
   query=v;
-  if(composing)return; // 中文输入法组字中不重绘，避免打断输入
-  const pos=el?el.selectionStart:null;
-  render();
-  const input=document.querySelector("#q");
-  if(input){input.focus();if(pos!==null)try{input.setSelectionRange(pos,pos)}catch(e){}}
+  if(composing)return; // 中文输入法组字中不更新，避免打断输入
+  // 只更新结果区，绝不重建搜索框（手机上重建会丢键盘和光标）
+  const box=document.querySelector("#results");
+  if(!box){render();return}
+  const apps=DATA.apps||[];
+  if(tab==="featured"){
+    const list=sortedApps(filtered(apps));
+    box.innerHTML=`<div class="section-head"><h2>应用库</h2><span class="spacer"></span>${sortBtns()}</div>`+
+      (list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">没找到这个应用，换个关键词试试</div>`);
+  }else if(tab==="catalog"&&currentCat){
+    const list=sortedApps(filtered(apps.filter(a=>a.category===currentCat)));
+    box.innerHTML=`<div class="section-head"><h2>${list.length} 款</h2><span class="spacer"></span>${sortBtns()}</div>`+
+      (list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">这个分类里没找到</div>`);
+  }
 }
 function setSort(v){sort=v;render()}
 function openCat(c){currentCat=c;query="";render();window.scrollTo(0,0)}
