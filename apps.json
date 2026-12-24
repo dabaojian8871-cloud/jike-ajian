@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:13:25.357086+00:00",
+  "updatedAt": "2026-12-24T14:57:51.497611+00:00",
   "categories": [
     "个性化",
     "实用工具",
@@ -17,6 +17,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -30,6 +31,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -43,6 +45,7 @@
       "description": "仅支持 iOS 26.0–27.4 beta 和巨魔设备",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -56,6 +59,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -69,6 +73,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -82,6 +87,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -95,6 +101,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -108,6 +115,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -118,9 +126,14 @@
       "subtitle": "一款短剧app",
       "version": "2.0",
       "icon": "icons/reczz28pNJ4az4Qc.png",
-      "description": "",
+      "description": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
       "downloadUrl": "",
-      "tutorialUrl": "http://用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
+      "tutorialUrl": "",
+      "installMethods": [
+        "稳定版证书",
+        "免费版证书",
+        "App ID签"
+      ],
       "hot": 0,
       "updatedAt": "2026-12-23"
     },
@@ -134,6 +147,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     },
@@ -147,6 +161,7 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "installMethods": [],
       "hot": 0,
       "updatedAt": ""
     }
