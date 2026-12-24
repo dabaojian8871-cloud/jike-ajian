@@ -140,6 +140,8 @@ def record_to_app(token, record, icons_dir):
         "description": text_of(fields.get("应用介绍")),
         "downloadUrl": link_of(fields.get("下载链接")),
         "tutorialUrl": link_of(fields.get("教程链接")),
+        "tutorialType": text_of(fields.get("教程类型")),
+        "tutorialText": text_of(fields.get("教程文字")),
         "installMethods": [str(x).strip() for x in (fields.get("安装方式") or []) if str(x).strip()] if isinstance(fields.get("安装方式"), list) else ([text_of(fields.get("安装方式"))] if text_of(fields.get("安装方式")) else []),
         "hot": hot if isinstance(hot, (int, float)) else 0,
         "updatedAt": updated_iso,

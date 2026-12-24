@@ -269,6 +269,21 @@ function getApp(id){
   if(a.downloadUrl)window.open(a.downloadUrl,"_blank");
   else toast("下载链接还没填，关注抖音「极客阿见」看视频教程");
 }
+
+function openTutorial(id){
+  const a=findApp(id);if(!a)return;
+  const type=a.tutorialType||"";
+  if(type==="文字教程"||(!a.tutorialUrl&&a.tutorialText)){
+    $("#modal").innerHTML=`<button class="close" onclick="openApp('${esc(a.id)}')">←</button>
+    <div class="head">${iconHtml(a,"lg")}<div><h2>${esc(a.name)} 教程</h2><div class="cat">文字教程</div></div></div>
+    <div class="introbox"><p class="desc">${esc(a.tutorialText||"教程文字还没填")}</p></div>`;
+    $("#modalbg").classList.add("open");
+  }else if(a.tutorialUrl){
+    window.open(a.tutorialUrl,"_blank");
+  }else{
+    toast("教程还没填，关注抖音「极客阿见」看视频教程");
+  }
+}
 function toggleSave(id){
   saved.has(id)?saved.delete(id):saved.add(id);
   localStorage.setItem("jike-saved",JSON.stringify([...saved]));
@@ -282,7 +297,7 @@ function openApp(id){
   <div class="actions">
     <button class="btn-primary" onclick="getApp('${esc(a.id)}')">获取</button>
     <button class="btn-ghost" onclick="toggleSave('${esc(a.id)}')">${saved.has(a.id)?"取消收藏":"收藏"}</button>
-    <button class="btn-ghost" onclick="${a.tutorialUrl?`window.open('${esc(a.tutorialUrl)}','_blank')`:`toast('教程视频在抖音 / B站「极客阿见」')`}">看教程</button>
+    <button class="btn-ghost" onclick="openTutorial('${esc(a.id)}')">看教程</button>
   </div>
   <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
   <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
