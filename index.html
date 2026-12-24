@@ -145,7 +145,7 @@ function cardHtml(app){
   return `<article class="card" onclick="openApp('${esc(app.id)}')">${iconHtml(app)}
   <div class="info"><div class="name">${esc(app.name)}</div><div class="sub">${esc(app.subtitle)}</div>
   <div class="meta">${esc(app.category)} · ${esc(meta(app))}</div></div>
-  <button class="getbtn" onclick="event.stopPropagation();getApp('${esc(app.id)}')">获取</button></article>`;
+  <button class="getbtn" onclick="event.stopPropagation();openApp('${esc(app.id)}')">获取</button></article>`;
 }
 function sortedApps(list){
   const arr=[...list];
