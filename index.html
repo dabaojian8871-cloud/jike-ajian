@@ -34,6 +34,9 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .fancard h2{font-size:22px;margin-top:2px}
 .fancard p{opacity:.88;margin-top:3px;font-size:14px}
 .fancard .go{margin-left:auto;background:#fff;color:#0a5cff;font-weight:700;border:0;border-radius:999px;padding:11px 20px;cursor:pointer;font-family:inherit;flex:none;position:relative;z-index:1;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.sharerow{margin-top:12px;display:flex;gap:12px}
+.sharerow button,.sharerow a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;border-radius:14px;background:var(--surface);border:1px solid var(--border);color:var(--text);font-size:15px;font-weight:650;font-family:inherit;cursor:pointer;text-decoration:none}
+.sharerow button:active,.sharerow a:active{opacity:.75}
 .section{margin-top:30px}
 .section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
 .section-head h2{font-size:21px;font-weight:750}
@@ -180,6 +183,10 @@ function render(){
       <div class="fantext"><div class="fanname">极客阿见 · 抖音</div><h2>关注极客阿见</h2><p>iOS 实用应用和好玩技巧，持续更新</p></div>
       <span class="go">去看看</span>
     </a>
+    <div class="sharerow">
+      <button onclick="shareSite()">↗ 分享本站</button>
+      <a href="x-safari-https://dabaojian8871-cloud.github.io/jike-ajian/" onclick="return safariTip(event)">◎ Safari 打开</a>
+    </div>
     <section class="section"><div class="section-head"><h2>今日热度</h2></div>
       <div class="hotband">${hot.map((a,i)=>`<div class="hotitem" onclick="openApp('${esc(a.id)}')"><span class="rank">${i+1}</span>${iconHtml(a)}<div class="nm">${esc(a.name)}</div></div>`).join("")}</div>
     </section>
@@ -212,6 +219,18 @@ function render(){
     <section class="section">${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">还没有收藏，点开应用详情就能收藏</div>`}</section>`;
   }
   $("#updated").textContent=DATA.updatedAt?`数据更新于 ${DATA.updatedAt.slice(0,16).replace("T"," ")} · 极客阿见`:"极客阿见";
+}
+
+async function shareSite(){
+  const url="https://dabaojian8871-cloud.github.io/jike-ajian/";
+  if(navigator.share){try{await navigator.share({title:"极客阿见 iOS 应用站",text:"iOS 实用应用精选，极客阿见帮你整理好了",url})}catch(e){}}
+  else{try{await navigator.clipboard.writeText(url);toast("链接已复制，去粘贴分享吧")}catch(e){toast(url)}}
+}
+function safariTip(e){
+  // x-safari- 协议在部分 App 内能跳 Safari；跳不动时复制链接兜底
+  setTimeout(async()=>{try{await navigator.clipboard.writeText("https://dabaojian8871-cloud.github.io/jike-ajian/")}catch(err){}
+    toast("没跳过去的话，链接已复制，粘贴到 Safari 打开")},1200);
+  return true;
 }
 function setTab(k){tab=k;query="";if(k!=="catalog")currentCat=null;if(k!=="topics")currentTopic=null;render();window.scrollTo(0,0)}
 let composing=false;
