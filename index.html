@@ -85,6 +85,11 @@ footer{margin-top:44px;color:var(--muted);font-size:12px;line-height:1.8;border-
 .kv{display:flex;gap:10px;margin:14px 0}
 .kv div{flex:1;background:var(--surface2);border-radius:14px;padding:12px;text-align:center}
 .kv b{display:block;font-size:15px}.kv span{color:var(--muted);font-size:12px}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tagrow .taglabel{width:100%;font-size:13px;color:var(--muted);font-weight:650}
+.tagrow .tag{padding:6px 12px;border-radius:999px;background:rgba(10,132,255,.14);color:#0a84ff;font-size:13px;font-weight:700}
+.introbox{margin-top:14px;background:var(--surface2);border:1px solid var(--border);border-radius:16px;padding:16px}
+.introbox h3{margin:0 0 8px}
 .modal h3{font-size:16px;margin:20px 0 8px}
 .modal .desc{color:var(--muted);line-height:1.75;font-size:14px;white-space:pre-wrap}
 .route{background:var(--surface2);border-radius:14px;padding:13px 15px;margin-top:9px;font-size:14px;line-height:1.6}
@@ -282,11 +287,8 @@ function openApp(id){
   <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
   <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
   <div><b>${a.hot||"—"}</b><span>热度</span></div></div>
-  <h3>应用介绍</h3><p class="desc">${esc(a.description||a.subtitle)}</p>
-  <h3>安装方式参考</h3>
-  <div class="route"><b>巨魔 TrollStore</b>支持的系统版本上可以永久签名，不用续签。</div>
-  <div class="route"><b>自签</b>用签名工具加证书在手机上签名安装，证书过期需要续签。</div>
-  <div class="route"><b>证书直装</b>安装方便，但证书有掉签风险，重要应用建议自签。</div>
+  ${(a.installMethods&&a.installMethods.length)?`<div class="tagrow"><span class="taglabel">支持安装方式</span>${a.installMethods.map(m=>`<span class="tag">${esc(m)}</span>`).join("")}</div>`:""}
+  <div class="introbox"><h3>应用介绍</h3><p class="desc">${esc(a.description||a.subtitle)}</p></div>
   ${same.length?`<h3>同类推荐</h3><div class="grid">${same.map(cardHtml).join("")}</div>`:""}`;
   $("#modalbg").classList.add("open");
 }
