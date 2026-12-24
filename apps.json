@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:57:51.497611+00:00",
+  "updatedAt": "2026-12-24T15:11:39.184198+00:00",
   "categories": [
     "个性化",
     "实用工具",
@@ -17,6 +17,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -31,6 +33,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -45,6 +49,8 @@
       "description": "仅支持 iOS 26.0–27.4 beta 和巨魔设备",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -59,6 +65,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -73,6 +81,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -87,6 +97,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -101,6 +113,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -115,6 +129,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -122,13 +138,15 @@
     {
       "id": "reczz28pNJ4az4Qc",
       "name": "果多",
-      "category": "签名工具",
+      "category": "影音娱乐",
       "subtitle": "一款短剧app",
       "version": "2.0",
       "icon": "icons/reczz28pNJ4az4Qc.png",
       "description": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
       "downloadUrl": "",
-      "tutorialUrl": "",
+      "tutorialUrl": "http://www.baidu.com",
+      "tutorialType": "文字教程",
+      "tutorialText": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
       "installMethods": [
         "稳定版证书",
         "免费版证书",
@@ -147,6 +165,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -161,6 +181,8 @@
       "description": "",
       "downloadUrl": "",
       "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
