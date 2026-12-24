@@ -185,7 +185,7 @@ function render(){
     </a>
     <div class="sharerow">
       <button onclick="shareSite()">↗ 分享本站</button>
-      <a href="x-safari-https://dabaojian8871-cloud.github.io/jike-ajian/" onclick="return safariTip(event)">◎ Safari 打开</a>
+      <a href="x-safari-https://dabaojian8871-cloud.github.io/jike-ajian/" onclick="return safariTip(event)"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#1c7ef2" stroke-width="2.5"/><g stroke="#9db8d2" stroke-width="1.6"><path d="M24 6v5M24 37v5M6 24h5M37 24h5M11.3 11.3l3.5 3.5M33.2 33.2l3.5 3.5M36.7 11.3l-3.5 3.5M14.8 33.2l-3.5 3.5"/></g><polygon points="24,24 33,15 27,27" fill="#ff3b30"/><polygon points="24,24 15,33 21,21" fill="#e8eef5"/><circle cx="24" cy="24" r="2.4" fill="#5b6b7c"/></svg> Safari 中打开网站</a>
     </div>
     <section class="section"><div class="section-head"><h2>今日热度</h2></div>
       <div class="hotband">${hot.map((a,i)=>`<div class="hotitem" onclick="openApp('${esc(a.id)}')"><span class="rank">${i+1}</span>${iconHtml(a)}<div class="nm">${esc(a.name)}</div></div>`).join("")}</div>
@@ -223,8 +223,12 @@ function render(){
 
 async function shareSite(){
   const url="https://dabaojian8871-cloud.github.io/jike-ajian/";
-  if(navigator.share){try{await navigator.share({title:"极客阿见 iOS 应用站",text:"iOS 实用应用精选，极客阿见帮你整理好了",url})}catch(e){}}
-  else{try{await navigator.clipboard.writeText(url);toast("链接已复制，去粘贴分享吧")}catch(e){toast(url)}}
+  try{await navigator.clipboard.writeText(url);toast("网站地址已复制，去粘贴分享吧")}
+  catch(e){
+    const ta=document.createElement("textarea");ta.value=url;document.body.appendChild(ta);
+    ta.select();try{document.execCommand("copy");toast("网站地址已复制，去粘贴分享吧")}catch(err){toast(url)}
+    ta.remove();
+  }
 }
 function safariTip(e){
   // x-safari- 协议在部分 App 内能跳 Safari；跳不动时复制链接兜底
