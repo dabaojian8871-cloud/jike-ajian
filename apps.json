@@ -1,1 +1,154 @@
-{"apps":[{"category":"签名工具","description":"手机上就能给 IPA 签名安装，内置免费版证书，签牛还会不定期更新有效证书。","downloadUrl":"","hot":100,"icon":"","id":"qianniu","name":"签牛","subtitle":"内置免费版证书，不定期更新有效证书","tutorialUrl":"","updatedAt":"","version":""},{"category":"签名工具","description":"内置免费软件源，找应用、下载、签名安装一条龙，适合新手。","downloadUrl":"","hot":95,"icon":"","id":"ezsign","name":"EZSign","subtitle":"内置免费软件源的签名工具","tutorialUrl":"","updatedAt":"","version":""},{"category":"签名工具","description":"内置免费版证书的签名工具，签名过程全部在手机上完成。","downloadUrl":"","hot":90,"icon":"","id":"quannengqian","name":"全能签","subtitle":"内置免费版证书的签名工具","tutorialUrl":"","updatedAt":"","version":""},{"category":"签名工具","description":"内置免费版证书的签名工具，操作简单，上手快。","downloadUrl":"","hot":88,"icon":"","id":"qingsoongqian","name":"轻松签","subtitle":"内置免费版证书的签名工具","tutorialUrl":"","updatedAt":"","version":""},{"category":"签名工具","description":"内置免费版证书的签名工具，新手友好。","downloadUrl":"","hot":86,"icon":"","id":"xiaobaiqian","name":"小白签","subtitle":"内置免费版证书的签名工具","tutorialUrl":"","updatedAt":"","version":""},{"category":"签名工具","description":"巨魔 TrollStore 安装方式，支持的系统版本上可以永久签名。","downloadUrl":"","hot":92,"icon":"","id":"trollstore","name":"巨魔","subtitle":"TrollStore 巨魔安装方式","tutorialUrl":"","updatedAt":"","version":""},{"category":"实用工具","description":"自己给自己续签，桌面小组件看剩余天数，装 IPA 前还能改名换图标看权限。","downloadUrl":"","hot":85,"icon":"","id":"altload","name":"AltLoad","subtitle":"自己给自己续签，小组件看剩余天数","tutorialUrl":"","updatedAt":"","version":"3.0.0"},{"category":"实用工具","description":"人在家，定位在环游世界。直接在 iPhone 上运行的定位工具。","downloadUrl":"","hot":80,"icon":"","id":"roam-control","name":"Roam Control","subtitle":"iPhone 定位工具","tutorialUrl":"","updatedAt":"","version":""},{"category":"个性化","description":"在 iPhone 上改钱包卡面、图标角标和状态栏。仅支持 iOS 26.0–27.4 beta 和巨魔设备。","downloadUrl":"","hot":78,"icon":"","id":"facet","name":"Facet","subtitle":"改钱包卡面、图标角标和状态栏","tutorialUrl":"","updatedAt":"","version":"0.2.6"},{"category":"个性化","description":"整套图标主题和动态壁纸，让主屏幕换个样子。","downloadUrl":"","hot":75,"icon":"","id":"samae","name":"Samae","subtitle":"整套图标主题和动态壁纸","tutorialUrl":"","updatedAt":"","version":""},{"category":"影音娱乐","description":"短剧应用，自动连播、竖滑切换，支持投屏和电视联动，iPhone、iPad 都能用。","downloadUrl":"","hot":98,"icon":"","id":"guoduo","name":"果多","subtitle":"短剧应用，支持投屏和电视联动","tutorialUrl":"","updatedAt":"","version":"2.0"}],"categories":["签名工具","实用工具","个性化","影音娱乐"],"updatedAt":""}
+{
+  "updatedAt": "2026-12-24T12:55:26.469698+00:00",
+  "categories": [
+    "个性化",
+    "实用工具",
+    "影音娱乐",
+    "签名工具"
+  ],
+  "apps": [
+    {
+      "id": "altload",
+      "name": "AltLoad",
+      "category": "实用工具",
+      "subtitle": "自己给自己续签,小组件看剩余天数",
+      "version": "3.0.0",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "ezsign",
+      "name": "EZSign",
+      "category": "签名工具",
+      "subtitle": "内置免费软件源的签名工具",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "facet",
+      "name": "Facet",
+      "category": "个性化",
+      "subtitle": "改钱包卡面、图标角标和状态栏",
+      "version": "0.2.6",
+      "icon": "",
+      "description": "仅支持 iOS 26.0–27.4 beta 和巨魔设备",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "roam-control",
+      "name": "Roam Control",
+      "category": "实用工具",
+      "subtitle": "iPhone 定位工具",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "samae",
+      "name": "Samae",
+      "category": "个性化",
+      "subtitle": "整套图标主题和动态壁纸",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "reczz28pNJ4az4ea",
+      "name": "全能签",
+      "category": "签名工具",
+      "subtitle": "内置免费版证书的签名工具",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "reczz28pNJ4az4nz",
+      "name": "小白签",
+      "category": "签名工具",
+      "subtitle": "内置免费版证书的签名工具",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "reczz28pNJ4az4rV",
+      "name": "巨魔",
+      "category": "签名工具",
+      "subtitle": "TrollStore 巨魔安装方式",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "reczz28pNJ4az56J",
+      "name": "果多",
+      "category": "影音娱乐",
+      "subtitle": "短剧应用,支持投屏和电视联动",
+      "version": "2.0",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "reczz28pNJ4az4Qc",
+      "name": "签牛",
+      "category": "签名工具",
+      "subtitle": "内置免费版证书,不定期更新有效证书",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "reczz28pNJ4az4jU",
+      "name": "轻松签",
+      "category": "签名工具",
+      "subtitle": "内置免费版证书的签名工具",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "hot": 0,
+      "updatedAt": ""
+    }
+  ]
+}
