@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""把飞书多维表格「极客阿见应用站」同步成网站用的 apps.json。
+
+凭证只从环境变量读，不写进代码：
+  FEISHU_APP_ID / FEISHU_APP_SECRET  飞书开放平台自建应用凭证
+  FEISHU_BASE_TOKEN                   多维表格 app_token（链接 /base/ 后面那段）
+  FEISHU_TABLE_ID                     数据表 table_id（链接 table= 参数）
+
+用法：python3 sync_feishu.py [--out apps.json] [--icons-dir icons]
+图标附件会下载到 icons 目录，apps.json 里引用相对路径；没有图标时 icon 为空，
+网站端用渐变首字图占位。
+"""
+import argparse
+import json
+import os
+import re
+import sys
+import urllib.request
+from datetime import datetime, timezone
+
+API = "https://open.feishu.cn/open-apis"
+
+
+def call(method, path, token=None, body=None):
+    req = urllib.request.Request(API + path, method=method)
+    req.add_header("Content-Type", "application/json; charset=utf-8")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    data = json.dumps(body).encode() if body is not None else None
+    with urllib.request.urlopen(req, data=data, timeout=30) as resp:
+        payload = json.loads(resp.read().decode())
+    if payload.get("code") != 0:
+        raise RuntimeError(f"飞书 API 错误 {payload.get('code')}: {payload.get('msg')} ({path})")
+    return payload.get("data", {})
+
+
+def tenant_token(app_id, app_secret):
+    data = call("POST", "/auth/v3/tenant_access_token/internal",
+                body={"app_id": app_id, "app_secret": app_secret})
+    return data["tenant_access_token"]
+
+
+def list_records(token, base_token, table_id):
+    records, page_token = [], None
+    while True:
+        path = f"/bitable/v1/apps/{base_token}/tables/{table_id}/records?page_size=500"
+        if page_token:
+            path += f"&page_token={page_token}"
+        data = call("GET", path, token)
+        records.extend(data.get("items", []))
+        if not data.get("has_more"):
+            return records
+        page_token = data.get("page_token")
+
+
+def text_of(value):
+    """文本字段可能是字符串，也可能是 [{text: ...}] 分段列表。"""
+    if value is None:
+        return ""
+    if isinstance(value, str):
+        return value.strip()
+    if isinstance(value, list):
+        return "".join(seg.get("text", "") if isinstance(seg, dict) else str(seg)
+                       for seg in value).strip()
+    return str(value).strip()
+
+
+def link_of(value):
+    """超链接字段可能是 {link, text} 或字符串。"""
+    if isinstance(value, dict):
+        return (value.get("link") or "").strip()
+    return text_of(value)
+
+
+def slugify(name, fallback):
+    slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+    return slug or fallback
+
+
+def download_icon(token, attachment, dest_dir, slug):
+    file_token = attachment.get("file_token")
+    if not file_token:
+        return ""
+    ext = os.path.splitext(attachment.get("name", ""))[1].lower() or ".png"
+    if ext not in {".png", ".jpg", ".jpeg", ".webp", ".gif"}:
+        ext = ".png"
+    os.makedirs(dest_dir, exist_ok=True)
+    filename = f"{slug}{ext}"
+    req = urllib.request.Request(f"{API}/drive/v1/medias/{file_token}/download")
+    req.add_header("Authorization", f"Bearer {token}")
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        content = resp.read()
+    with open(os.path.join(dest_dir, filename), "wb") as f:
+        f.write(content)
+    return f"{os.path.basename(dest_dir)}/{filename}"
+
+
+def record_to_app(token, record, icons_dir):
+    fields = record.get("fields", {})
+    name = text_of(fields.get("应用名称"))
+    if not name:
+        return None
+    if fields.get("是否上架") is False:
+        return None
+    slug = slugify(name, record.get("record_id", "app"))
+    icon = ""
+    attachments = fields.get("图标") or []
+    if isinstance(attachments, list) and attachments and icons_dir:
+        try:
+            icon = download_icon(token, attachments[0], icons_dir, slug)
+        except Exception as e:  # 图标下载失败不挡整表同步，网站用占位图
+            print(f"警告：{name} 图标下载失败：{e}", file=sys.stderr)
+    updated = fields.get("更新时间")
+    updated_iso = ""
+    if isinstance(updated, (int, float)) and updated > 0:
+        updated_iso = datetime.fromtimestamp(updated / 1000, tz=timezone.utc).date().isoformat()
+    hot = fields.get("热度")
+    return {
+        "id": slug,
+        "name": name,
+        "category": text_of(fields.get("类目")) or "未分类",
+        "subtitle": text_of(fields.get("副标题")),
+        "version": text_of(fields.get("版本")),
+        "icon": icon,
+        "description": text_of(fields.get("应用介绍")),
+        "downloadUrl": link_of(fields.get("下载链接")),
+        "tutorialUrl": link_of(fields.get("教程链接")),
+        "hot": hot if isinstance(hot, (int, float)) else 0,
+        "updatedAt": updated_iso,
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--out", default="apps.json")
+    parser.add_argument("--icons-dir", default="icons")
+    args = parser.parse_args()
+
+    app_id = os.environ.get("FEISHU_APP_ID", "")
+    app_secret = os.environ.get("FEISHU_APP_SECRET", "")
+    base_token = os.environ.get("FEISHU_BASE_TOKEN", "")
+    table_id = os.environ.get("FEISHU_TABLE_ID", "")
+    missing = [k for k, v in [("FEISHU_APP_ID", app_id), ("FEISHU_APP_SECRET", app_secret),
+                              ("FEISHU_BASE_TOKEN", base_token), ("FEISHU_TABLE_ID", table_id)] if not v]
+    if missing:
+        sys.exit(f"缺少环境变量：{', '.join(missing)}")
+
+    token = tenant_token(app_id, app_secret)
+    records = list_records(token, base_token, table_id)
+    apps = [a for a in (record_to_app(token, r, args.icons_dir) for r in records) if a]
+    apps.sort(key=lambda a: (-a["hot"], a["name"]))
+    categories = sorted({a["category"] for a in apps})
+    payload = {
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
+        "categories": categories,
+        "apps": apps,
+    }
+    with open(args.out, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    print(f"同步完成：{len(apps)} 款上架应用，{len(categories)} 个类目 -> {args.out}")
+
+
+if __name__ == "__main__":
+    main()

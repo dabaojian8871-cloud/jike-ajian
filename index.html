@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>精选 · 极客阿见</title>
+<meta name="description" content="极客阿见精选 iOS 实用应用与签名工具，附自签教程。">
+<style>
+:root{--bg:#0a0a0c;--surface:#17171c;--surface2:#1f1f26;--text:#f5f5f7;--muted:#9a9aa5;--border:#2a2a33;--accent:#0a84ff;--accent-text:#fff;--radius:20px}
+html[data-theme=light]{--bg:#f5f5f7;--surface:#fff;--surface2:#ececf1;--text:#1d1d1f;--muted:#6e6e73;--border:#dcdce2;--accent:#0071e3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;gap:18px;height:56px}
+.logo{font-weight:800;font-size:18px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav nav{display:flex;gap:4px;margin-left:auto}
+.nav nav button{background:none;border:0;color:var(--muted);font-size:15px;padding:8px 12px;border-radius:999px;cursor:pointer;font-family:inherit}
+.nav nav button.active{color:var(--text);background:var(--surface2);font-weight:600}
+.iconbtn{background:var(--surface2);border:1px solid var(--border);color:var(--text);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:16px;flex:none}
+.hero{padding:36px 0 8px}
+.hero h1{font-size:clamp(28px,6vw,44px);font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--muted);margin-top:8px;font-size:16px}
+.search{margin-top:20px;display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:0 14px;height:50px}
+.search input{flex:1;background:none;border:0;outline:0;color:var(--text);font-size:16px;font-family:inherit}
+.fancard{margin-top:18px;background:linear-gradient(120deg,#0a84ff,#7d5cff);border-radius:var(--radius);padding:22px;color:#fff;display:flex;align-items:center;gap:16px;cursor:pointer}
+.fancard h2{font-size:20px}.fancard p{opacity:.85;margin-top:4px;font-size:14px}
+.fancard .go{margin-left:auto;background:#fff;color:#0a5cff;font-weight:700;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;font-family:inherit;flex:none}
+.section{margin-top:30px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.section-head h2{font-size:21px;font-weight:750}
+.section-head .spacer{flex:1}
+.sortbtns{display:flex;background:var(--surface2);border-radius:999px;padding:3px}
+.sortbtns button{border:0;background:none;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:13px}
+.sortbtns button.active{background:var(--surface);color:var(--text);font-weight:600}
+.hotband{display:flex;gap:14px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.hotband::-webkit-scrollbar{display:none}
+.hotitem{flex:none;width:76px;text-align:center;cursor:pointer;position:relative}
+.hotitem .rank{position:absolute;top:-4px;left:2px;background:var(--accent);color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:2px 7px;z-index:1}
+.hotitem .nm{font-size:12px;margin-top:6px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;display:flex;gap:14px;cursor:pointer;transition:transform .15s}
+.card:active{transform:scale(.985)}
+.appicon{width:60px;height:60px;border-radius:15px;flex:none;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;color:#fff;object-fit:cover}
+.appicon.lg{width:84px;height:84px;border-radius:21px;font-size:34px}
+.hotitem .appicon{width:64px;height:64px;margin:0 auto}
+.card .info{min-width:0;flex:1}
+.card .name{font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .sub{color:var(--muted);font-size:13px;margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{color:var(--muted);font-size:12px;margin-top:8px}
+.getbtn{align-self:center;background:var(--surface2);color:var(--accent);border:0;font-weight:700;border-radius:999px;padding:7px 16px;cursor:pointer;font-family:inherit;flex:none}
+.catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.catcard{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;cursor:pointer}
+.catcard h3{font-size:17px}.catcard p{color:var(--muted);font-size:13px;margin-top:5px}
+.empty{color:var(--muted);text-align:center;padding:48px 0}
+footer{margin-top:44px;color:var(--muted);font-size:12px;line-height:1.8;border-top:1px solid var(--border);padding-top:18px}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(16px);border-top:1px solid var(--border);display:none}
+.bottomnav div{max-width:520px;margin:0 auto;display:flex}
+.bottomnav button{flex:1;background:none;border:0;color:var(--muted);font-family:inherit;font-size:12px;padding:9px 0 calc(9px + env(safe-area-inset-bottom));cursor:pointer}
+.bottomnav button.active{color:var(--accent);font-weight:700}
+.bottomnav .ic{display:block;font-size:20px;margin-bottom:2px}
+@media(max-width:640px){.nav nav{display:none}.bottomnav{display:block}.grid{grid-template-columns:1fr}}
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:30;display:none;align-items:flex-end;justify-content:center}
+.modal-bg.open{display:flex}
+.modal{background:var(--surface);width:min(640px,100%);max-height:88vh;overflow:auto;border-radius:24px 24px 0 0;padding:24px}
+@media(min-width:641px){.modal-bg{align-items:center}.modal{border-radius:24px}}
+.modal .head{display:flex;gap:16px;align-items:center}
+.modal h2{font-size:22px}.modal .cat{color:var(--muted);font-size:13px;margin-top:3px}
+.modal .sub{color:var(--muted);margin-top:5px;font-size:14px}
+.actions{display:flex;gap:10px;margin:20px 0}
+.actions button{flex:1;border:0;border-radius:13px;padding:13px;font-size:15px;font-weight:700;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--accent);color:var(--accent-text)}
+.btn-ghost{background:var(--surface2);color:var(--text)}
+.kv{display:flex;gap:10px;margin:14px 0}
+.kv div{flex:1;background:var(--surface2);border-radius:14px;padding:12px;text-align:center}
+.kv b{display:block;font-size:15px}.kv span{color:var(--muted);font-size:12px}
+.modal h3{font-size:16px;margin:20px 0 8px}
+.modal .desc{color:var(--muted);line-height:1.75;font-size:14px;white-space:pre-wrap}
+.route{background:var(--surface2);border-radius:14px;padding:13px 15px;margin-top:9px;font-size:14px;line-height:1.6}
+.route b{display:block;margin-bottom:2px}
+.close{float:right;background:var(--surface2);border:0;color:var(--muted);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:15px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);background:var(--text);color:var(--bg);padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:40;max-width:88vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%)}
+.tut{display:flex;align-items:center;gap:13px;background:var(--surface2);border-radius:15px;padding:15px;margin-top:10px;cursor:pointer}
+.tut b{font-size:15px}.tut p{color:var(--muted);font-size:13px;margin-top:2px}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo">极客<span>阿见</span></div>
+  <nav id="topnav"></nav>
+  <button class="iconbtn" id="themebtn" title="深浅色切换">◐</button>
+</div></header>
+
+<main class="wrap" id="main"></main>
+
+<footer class="wrap">
+  <p>本站仅做应用信息整理与教程分享，下载与安装请自行评估风险；应用版权归原作者所有。</p>
+  <p id="updated"></p>
+</footer>
+
+<div class="bottomnav"><div id="bottomnav"></div></div>
+
+<div class="modal-bg" id="modalbg"><div class="modal" id="modal"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const FALLBACK = {categories:["签名工具","实用工具","个性化","影音娱乐"],apps:[
+{id:"qianniu",name:"签牛",category:"签名工具",subtitle:"内置免费版证书，不定期更新有效证书",version:"",icon:"",description:"手机上就能给 IPA 签名安装，内置免费版证书，签牛还会不定期更新有效证书。",downloadUrl:"",tutorialUrl:"",hot:100,updatedAt:""},
+{id:"guoduo",name:"果多",category:"影音娱乐",subtitle:"短剧应用，支持投屏和电视联动",version:"2.0",icon:"",description:"短剧应用，自动连播、竖滑切换，支持投屏和电视联动。",downloadUrl:"",tutorialUrl:"",hot:98,updatedAt:""},
+{id:"ezsign",name:"EZSign",category:"签名工具",subtitle:"内置免费软件源的签名工具",version:"",icon:"",description:"内置免费软件源，找应用、下载、签名安装一条龙。",downloadUrl:"",tutorialUrl:"",hot:95,updatedAt:""}
+]};
+const TABS=[["featured","精选","★"],["catalog","分类","▦"],["topics","专题","◆"],["saved","收藏","♥"]];
+const TOPICS=[
+ {name:"签名工具合集",desc:"签牛、EZSign、全能签、轻松签、小白签、巨魔都在这",filter:a=>a.category==="签名工具"},
+ {name:"新手自签入门",desc:"先装签名工具，再装你想要的应用",filter:a=>a.category==="签名工具"||a.category==="实用工具"},
+ {name:"极客阿见视频同款",desc:"短视频里分享过的应用",filter:()=>true}];
+const TUTORIALS=[
+ ["自签入门教程","从装签名工具到装好第一个应用"],
+ ["巨魔安装教程","支持的系统版本上永久签名"],
+ ["证书说明","免费版证书和付费证书有什么区别"],
+ ["签名工具怎么选","6 款工具各自适合谁"]];
+const GRADIENTS=[["#0a84ff","#5e5ce6"],["#ff6482","#bf5af2"],["#30d158","#0a84ff"],["#ff9f0a","#ff375f"],["#64d2ff","#0a84ff"],["#ffd60a","#ff9f0a"],["#bf5af2","#5e5ce6"],["#32ade6","#30d158"]];
+let DATA=FALLBACK, tab="featured", query="", sort="hot", currentCat=null, currentTopic=null;
+let saved=new Set(JSON.parse(localStorage.getItem("jike-saved")||"[]"));
+const $=s=>document.querySelector(s);
+const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+function iconHtml(app,cls=""){
+  if(app.icon) return `<img class="appicon ${cls}" src="${esc(app.icon)}" alt="${esc(app.name)}">`;
+  let h=0;for(const c of app.name)h=(h*31+c.codePointAt(0))%997;
+  const g=GRADIENTS[h%GRADIENTS.length];
+  return `<div class="appicon ${cls}" style="background:linear-gradient(135deg,${g[0]},${g[1]})">${esc(app.name.slice(0,1))}</div>`;
+}
+function meta(app){return [app.version?"v"+app.version:"",app.updatedAt?app.updatedAt+" 更新":""].filter(Boolean).join(" · ")||"—"}
+function cardHtml(app){
+  return `<article class="card" onclick="openApp('${esc(app.id)}')">${iconHtml(app)}
+  <div class="info"><div class="name">${esc(app.name)}</div><div class="sub">${esc(app.subtitle)}</div>
+  <div class="meta">${esc(app.category)} · ${esc(meta(app))}</div></div>
+  <button class="getbtn" onclick="event.stopPropagation();getApp('${esc(app.id)}')">获取</button></article>`;
+}
+function sortedApps(list){
+  const arr=[...list];
+  if(sort==="hot")arr.sort((a,b)=>(b.hot||0)-(a.hot||0));
+  else arr.sort((a,b)=>String(b.updatedAt||"").localeCompare(String(a.updatedAt||""))||(b.hot||0)-(a.hot||0));
+  return arr;
+}
+function filtered(list){
+  if(!query)return list;
+  const q=query.toLowerCase();
+  return list.filter(a=>(a.name+a.subtitle+a.category).toLowerCase().includes(q));
+}
+function sortBtns(){return `<div class="sortbtns">
+  <button class="${sort==="recent"?"active":""}" onclick="setSort('recent')">最近更新</button>
+  <button class="${sort==="hot"?"active":""}" onclick="setSort('hot')">热门</button></div>`}
+function renderNav(){
+  $("#topnav").innerHTML=TABS.map(([k,n])=>`<button class="${tab===k?"active":""}" onclick="setTab('${k}')">${n}</button>`).join("");
+  $("#bottomnav").innerHTML=TABS.map(([k,n,ic])=>`<button class="${tab===k?"active":""}" onclick="setTab('${k}')"><span class="ic">${ic}</span>${n}${k==="saved"&&saved.size?` (${saved.size})`:""}</button>`).join("");
+}
+function render(){
+  renderNav();
+  const main=$("#main");const apps=DATA.apps||[];
+  if(tab==="featured"){
+    const hot=sortedApps(apps).slice(0,10);
+    const list=sortedApps(filtered(apps));
+    main.innerHTML=`
+    <section class="hero"><h1>iOS 实用应用精选</h1><p>签名工具、实用小技巧，极客阿见帮你整理好了</p>
+      <div class="search"><span>⌕</span><input id="q" placeholder="搜索应用" value="${esc(query)}" oninput="setQuery(this.value)"></div>
+    </section>
+    <section class="fancard" onclick="toast('进粉丝群领 IPA，关注抖音 / B站「极客阿见」')">
+      <div><h2>进粉丝群领 IPA</h2><p>视频同款应用和安装包都在群里</p></div><button class="go">去看看</button>
+    </section>
+    <section class="section"><div class="section-head"><h2>今日热度</h2></div>
+      <div class="hotband">${hot.map((a,i)=>`<div class="hotitem" onclick="openApp('${esc(a.id)}')"><span class="rank">${i+1}</span>${iconHtml(a)}<div class="nm">${esc(a.name)}</div></div>`).join("")}</div>
+    </section>
+    <section class="section"><div class="section-head"><h2>应用库</h2><span class="spacer"></span>${sortBtns()}</div>
+      ${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">没找到这个应用，换个关键词试试</div>`}
+    </section>
+    <section class="section"><div class="section-head"><h2>自签教程</h2></div>
+      ${TUTORIALS.map(t=>`<div class="tut" onclick="toast('教程视频在抖音 / B站「极客阿见」')"><div><b>${t[0]}</b><p>${t[1]}</p></div></div>`).join("")}
+    </section>`;
+    const q=$("#q");if(q&&query){q.focus();q.setSelectionRange(q.value.length,q.value.length)}
+  }else if(tab==="catalog"&&!currentCat){
+    const cats=DATA.categories&&DATA.categories.length?DATA.categories:[...new Set(apps.map(a=>a.category))];
+    main.innerHTML=`<section class="hero"><h1>分类</h1><p>共 ${apps.length} 款应用</p></section>
+    <section class="section"><div class="catgrid">${cats.map(c=>`<div class="catcard" onclick="openCat('${esc(c)}')"><h3>${esc(c)}</h3><p>${apps.filter(a=>a.category===c).length} 款应用</p></div>`).join("")}</div></section>`;
+  }else if(tab==="catalog"&&currentCat){
+    const list=sortedApps(filtered(apps.filter(a=>a.category===currentCat)));
+    main.innerHTML=`<section class="hero"><h1>${esc(currentCat)}</h1><p><a href="#" onclick="openCat(null);return false">← 全部分类</a></p>
+      <div class="search"><span>⌕</span><input placeholder="在这个分类里搜索" value="${esc(query)}" oninput="setQuery(this.value)"></div></section>
+    <section class="section"><div class="section-head"><h2>${list.length} 款</h2><span class="spacer"></span>${sortBtns()}</div>
+      ${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">这个分类里没找到</div>`}</section>`;
+  }else if(tab==="topics"&&currentTopic===null){
+    main.innerHTML=`<section class="hero"><h1>专题</h1><p>按场景整理好的合集</p></section>
+    <section class="section"><div class="catgrid">${TOPICS.map((t,i)=>`<div class="catcard" onclick="openTopic(${i})"><h3>${t.name}</h3><p>${t.desc}</p><p>${apps.filter(t.filter).length} 款应用</p></div>`).join("")}</div></section>`;
+  }else if(tab==="topics"){
+    const t=TOPICS[currentTopic];const list=sortedApps(apps.filter(t.filter));
+    main.innerHTML=`<section class="hero"><h1>${t.name}</h1><p><a href="#" onclick="openTopic(null);return false">← 全部专题</a> · ${t.desc}</p></section>
+    <section class="section"><div class="grid">${list.map(cardHtml).join("")}</div></section>`;
+  }else if(tab==="saved"){
+    const list=apps.filter(a=>saved.has(a.id));
+    main.innerHTML=`<section class="hero"><h1>收藏</h1><p>保存在当前浏览器里，不用注册账号</p></section>
+    <section class="section">${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">还没有收藏，点开应用详情就能收藏</div>`}</section>`;
+  }
+  $("#updated").textContent=DATA.updatedAt?`数据更新于 ${DATA.updatedAt.slice(0,16).replace("T"," ")} · 极客阿见`:"极客阿见";
+}
+function setTab(k){tab=k;query="";if(k!=="catalog")currentCat=null;if(k!=="topics")currentTopic=null;render();window.scrollTo(0,0)}
+function setQuery(v){query=v;render()}
+function setSort(v){sort=v;render()}
+function openCat(c){currentCat=c;query="";render();window.scrollTo(0,0)}
+function openTopic(i){currentTopic=i;render();window.scrollTo(0,0)}
+function findApp(id){return (DATA.apps||[]).find(a=>a.id===id)}
+function getApp(id){
+  const a=findApp(id);if(!a)return;
+  if(a.downloadUrl)window.open(a.downloadUrl,"_blank");
+  else toast("下载链接还没填，进粉丝群领取");
+}
+function toggleSave(id){
+  saved.has(id)?saved.delete(id):saved.add(id);
+  localStorage.setItem("jike-saved",JSON.stringify([...saved]));
+  openApp(id);renderNav();
+}
+function openApp(id){
+  const a=findApp(id);if(!a)return;
+  const same=(DATA.apps||[]).filter(x=>x.category===a.category&&x.id!==a.id).slice(0,4);
+  $("#modal").innerHTML=`<button class="close" onclick="closeModal()">✕</button>
+  <div class="head">${iconHtml(a,"lg")}<div><h2>${esc(a.name)}</h2><div class="cat">${esc(a.category)}</div><div class="sub">${esc(a.subtitle)}</div></div></div>
+  <div class="actions">
+    <button class="btn-primary" onclick="getApp('${esc(a.id)}')">获取</button>
+    <button class="btn-ghost" onclick="toggleSave('${esc(a.id)}')">${saved.has(a.id)?"取消收藏":"收藏"}</button>
+    <button class="btn-ghost" onclick="${a.tutorialUrl?`window.open('${esc(a.tutorialUrl)}','_blank')`:`toast('教程视频在抖音 / B站「极客阿见」')`}">看教程</button>
+  </div>
+  <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
+  <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
+  <div><b>${a.hot||"—"}</b><span>热度</span></div></div>
+  <h3>应用介绍</h3><p class="desc">${esc(a.description||a.subtitle)}</p>
+  <h3>安装方式参考</h3>
+  <div class="route"><b>巨魔 TrollStore</b>支持的系统版本上可以永久签名，不用续签。</div>
+  <div class="route"><b>自签</b>用签名工具加证书在手机上签名安装，证书过期需要续签。</div>
+  <div class="route"><b>证书直装</b>安装方便，但证书有掉签风险，重要应用建议自签。</div>
+  ${same.length?`<h3>同类推荐</h3><div class="grid">${same.map(cardHtml).join("")}</div>`:""}`;
+  $("#modalbg").classList.add("open");
+}
+function closeModal(){$("#modalbg").classList.remove("open")}
+$("#modalbg").addEventListener("click",e=>{if(e.target.id==="modalbg")closeModal()});
+$("#themebtn").onclick=()=>{
+  const h=document.documentElement;
+  h.dataset.theme=h.dataset.theme==="dark"?"light":"dark";
+  localStorage.setItem("jike-theme",h.dataset.theme);
+};
+document.documentElement.dataset.theme=localStorage.getItem("jike-theme")||"dark";
+render();
+fetch("apps.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()})
+  .then(d=>{if(d&&Array.isArray(d.apps)&&d.apps.length){DATA=d;render()}})
+  .catch(()=>{});
+</script>
+</body>
+</html>
