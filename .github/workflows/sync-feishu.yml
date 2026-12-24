@@ -27,7 +27,8 @@ jobs:
         run: |
           git config user.name "feishu-sync"
           git config user.email "feishu-sync@users.noreply.github.com"
-          git add apps.json icons
+          git add apps.json
+          if [ -d icons ]; then git add icons; fi
           if git diff --cached --quiet; then
             echo "数据无变化，不提交"
           else
