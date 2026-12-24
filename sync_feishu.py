@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
@@ -27,8 +28,15 @@ def call(method, path, token=None, body=None):
     if token:
         req.add_header("Authorization", f"Bearer {token}")
     data = json.dumps(body).encode() if body is not None else None
-    with urllib.request.urlopen(req, data=data, timeout=30) as resp:
-        payload = json.loads(resp.read().decode())
+    try:
+        with urllib.request.urlopen(req, data=data, timeout=30) as resp:
+            payload = json.loads(resp.read().decode())
+    except urllib.error.HTTPError as e:
+        # 飞书把业务错误码放在响应体里，读出来才知道真正原因
+        try:
+            payload = json.loads(e.read().decode())
+        except Exception:
+            raise RuntimeError(f"飞书 API HTTP {e.code} ({path})")
     if payload.get("code") != 0:
         raise RuntimeError(f"飞书 API 错误 {payload.get('code')}: {payload.get('msg')} ({path})")
     return payload.get("data", {})
