@@ -277,6 +277,14 @@ function openTutorial(id){
     <div class="head">${iconHtml(a,"lg")}<div><h2>${esc(a.name)} 教程</h2><div class="cat">文字教程</div></div></div>
     <div class="introbox"><p class="desc">${esc(a.tutorialText||"教程文字还没填")}</p></div>`;
     $("#modalbg").classList.add("open");
+  }else if(a.tutorialUrl&&(/\.mp4(\?|$)/i.test(a.tutorialUrl)||/bilibili\.com\/video\/(BV[0-9A-Za-z]+)/.test(a.tutorialUrl))){
+    const bv=(a.tutorialUrl.match(/bilibili\.com\/video\/(BV[0-9A-Za-z]+)/)||[])[1];
+    const player=bv?`<div style="position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#000"><iframe src="https://player.bilibili.com/player.html?bvid=${bv}&autoplay=0" style="position:absolute;inset:0;width:100%;height:100%;border:0" allowfullscreen></iframe></div>`
+      :`<video src="${esc(a.tutorialUrl)}" controls playsinline style="width:100%;border-radius:14px;background:#000"></video>`;
+    $("#modal").innerHTML=`<button class="close" onclick="openApp('${esc(a.id)}')">←</button>
+    <div class="head">${iconHtml(a,"lg")}<div><h2>${esc(a.name)} 教程</h2><div class="cat">视频教程</div></div></div>
+    <div style="margin-top:16px">${player}</div>`;
+    $("#modalbg").classList.add("open");
   }else if(a.tutorialUrl){
     window.open(a.tutorialUrl,"_blank");
   }else{
@@ -301,8 +309,8 @@ function openApp(id){
   <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
   <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
   <div><b>${(a.installMethods&&a.installMethods.length)?esc(a.installMethods.join("、")):"—"}</b><span>安装方式</span></div></div>
-  ${(a.installMethods&&a.installMethods.length)?`<div class="tagrow"><span class="taglabel">安装方式</span>${a.installMethods.map(m=>`<span class="tag">${esc(m)}</span>`).join("")}</div>`:""}
   <div class="introbox"><h3>应用介绍</h3><p class="desc">${esc(a.description||a.subtitle)}</p></div>
+  ${(a.installMethods&&a.installMethods.length)?`<div class="tagrow"><span class="taglabel">安装方式</span>${a.installMethods.map(m=>`<span class="tag">${esc(m)}</span>`).join("")}</div>`:""}
   ${same.length?`<h3>同类推荐</h3><div class="grid">${same.map(cardHtml).join("")}</div>`:""}`;
   $("#modalbg").classList.add("open");
 }
