@@ -127,7 +127,7 @@ const FALLBACK = {categories:["实用工具","影音娱乐","纯净砸壳","游�
 {id:"guoduo",name:"果多",category:"影音娱乐",subtitle:"短剧应用，支持投屏和电视联动",version:"2.0",icon:"",description:"短剧应用，自动连播、竖滑切换，支持投屏和电视联动。",downloadUrl:"",tutorialUrl:"",hot:98,updatedAt:""},
 {id:"ezsign",name:"EZSign",category:"自签",subtitle:"内置免费软件源的签名工具",version:"",icon:"",description:"内置免费软件源，找应用、下载、签名安装一条龙。",downloadUrl:"",tutorialUrl:"",hot:95,updatedAt:""}
 ]};
-const TABS=[["featured","精选","★"],["catalog","分类","▦"],["topics","专题","◆"],["saved","收藏","♥"]];
+const TABS=[["featured","精选","★"],["catalog","分类","▦"],["topics","教程","◆"],["saved","收藏","♥"]];
 const TOPICS=[
  {name:"签名工具合集",desc:"签牛、EZSign、全能签、轻松签、小白签、巨魔都在这",filter:a=>a.category==="自签"||a.category==="巨魔专用"},
  {name:"新手自签入门",desc:"先装签名工具，再装你想要的应用",filter:a=>a.category==="自签"||a.category==="巨魔专用"||a.category==="实用工具"},
@@ -211,11 +211,11 @@ function render(){
     <section class="section" id="results"><div class="section-head"><h2>${list.length} 款</h2><span class="spacer"></span>${sortBtns()}</div>
       ${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">这个分类里没找到</div>`}</section>`;
   }else if(tab==="topics"&&currentTopic===null){
-    main.innerHTML=`<section class="hero"><h1>专题</h1><p>按场景整理好的合集</p></section>
+    main.innerHTML=`<section class="hero"><h1>教程</h1><p>签名安装、工具使用，跟着学就行</p></section>
     <section class="section"><div class="catgrid">${TOPICS.map((t,i)=>`<div class="catcard" onclick="openTopic(${i})"><h3>${t.name}</h3><p>${t.desc}</p><p>${apps.filter(t.filter).length} 款应用</p></div>`).join("")}</div></section>`;
   }else if(tab==="topics"){
     const t=TOPICS[currentTopic];const list=sortedApps(apps.filter(t.filter));
-    main.innerHTML=`<section class="hero"><h1>${t.name}</h1><p><a href="#" onclick="openTopic(null);return false">← 全部专题</a> · ${t.desc}</p></section>
+    main.innerHTML=`<section class="hero"><h1>${t.name}</h1><p><a href="#" onclick="openTopic(null);return false">← 全部教程</a> · ${t.desc}</p></section>
     <section class="section"><div class="grid">${list.map(cardHtml).join("")}</div></section>`;
   }else if(tab==="saved"){
     const list=apps.filter(a=>saved.has(a.id));
@@ -314,7 +314,11 @@ $("#themebtn").onclick=()=>{
   h.dataset.theme=h.dataset.theme==="dark"?"light":"dark";
   localStorage.setItem("jike-theme",h.dataset.theme);
 };
-document.documentElement.dataset.theme=localStorage.getItem("jike-theme")||"dark";
+$("#themebtn").ondblclick=()=>{localStorage.removeItem("jike-theme");applyTheme();toast("已跟随系统深浅色")};
+const mq=window.matchMedia("(prefers-color-scheme: dark)");
+function applyTheme(){document.documentElement.dataset.theme=localStorage.getItem("jike-theme")||(mq.matches?"dark":"light")}
+mq.addEventListener("change",applyTheme);
+applyTheme();
 render();
 fetch("apps.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()})
   .then(d=>{if(d&&Array.isArray(d.apps)&&d.apps.length){DATA=d;render()}})
