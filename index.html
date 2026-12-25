@@ -300,8 +300,8 @@ function openApp(id){
   </div>
   <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
   <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
-  <div><b>${a.hot||"—"}</b><span>热度</span></div></div>
-  ${(a.installMethods&&a.installMethods.length)?`<div class="tagrow"><span class="taglabel">支持安装方式</span>${a.installMethods.map(m=>`<span class="tag">${esc(m)}</span>`).join("")}</div>`:""}
+  <div><b>${(a.installMethods&&a.installMethods.length)?esc(a.installMethods.join("、")):"—"}</b><span>安装方式</span></div></div>
+  ${(a.installMethods&&a.installMethods.length)?`<div class="tagrow"><span class="taglabel">安装方式</span>${a.installMethods.map(m=>`<span class="tag">${esc(m)}</span>`).join("")}</div>`:""}
   <div class="introbox"><h3>应用介绍</h3><p class="desc">${esc(a.description||a.subtitle)}</p></div>
   ${same.length?`<h3>同类推荐</h3><div class="grid">${same.map(cardHtml).join("")}</div>`:""}`;
   $("#modalbg").classList.add("open");
