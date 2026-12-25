@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:07:57.584915+00:00",
+  "updatedAt": "2026-12-25T14:34:27.091495+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -8,6 +8,24 @@
     "自签"
   ],
   "apps": [
+    {
+      "id": "reczz28pNJ4az4Qc",
+      "name": "果多",
+      "category": "影音娱乐",
+      "subtitle": "一款短剧app",
+      "version": "2.0",
+      "icon": "icons/reczz28pNJ4az4Qc.png",
+      "description": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
+      "downloadUrl": "",
+      "tutorialUrl": "http://www.baidu.com",
+      "tutorialType": "文字教程",
+      "tutorialText": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 1,
+      "updatedAt": "2026-12-23"
+    },
     {
       "id": "altload",
       "name": "AltLoad",
@@ -135,24 +153,6 @@
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
-    },
-    {
-      "id": "reczz28pNJ4az4Qc",
-      "name": "果多",
-      "category": "影音娱乐",
-      "subtitle": "一款短剧app",
-      "version": "2.0",
-      "icon": "icons/reczz28pNJ4az4Qc.png",
-      "description": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
-      "downloadUrl": "",
-      "tutorialUrl": "http://www.baidu.com",
-      "tutorialType": "文字教程",
-      "tutorialText": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-23"
     },
     {
       "id": "reczz28pNJ4az56J",
