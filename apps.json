@@ -1,10 +1,11 @@
 {
-  "updatedAt": "2026-12-24T15:11:39.184198+00:00",
+  "updatedAt": "2026-12-25T13:00:44.611217+00:00",
   "categories": [
-    "个性化",
     "实用工具",
+    "巨魔专用",
     "影音娱乐",
-    "签名工具"
+    "插件",
+    "自签"
   ],
   "apps": [
     {
@@ -26,7 +27,7 @@
     {
       "id": "ezsign",
       "name": "EZSign",
-      "category": "签名工具",
+      "category": "自签",
       "subtitle": "内置免费软件源的签名工具",
       "version": "",
       "icon": "",
@@ -42,7 +43,7 @@
     {
       "id": "facet",
       "name": "Facet",
-      "category": "个性化",
+      "category": "插件",
       "subtitle": "改钱包卡面、图标角标和状态栏",
       "version": "0.2.6",
       "icon": "",
@@ -74,7 +75,7 @@
     {
       "id": "samae",
       "name": "Samae",
-      "category": "个性化",
+      "category": "插件",
       "subtitle": "整套图标主题和动态壁纸",
       "version": "",
       "icon": "",
@@ -90,7 +91,7 @@
     {
       "id": "reczz28pNJ4az4ea",
       "name": "全能签",
-      "category": "签名工具",
+      "category": "自签",
       "subtitle": "内置免费版证书的签名工具",
       "version": "",
       "icon": "",
@@ -106,7 +107,7 @@
     {
       "id": "reczz28pNJ4az4nz",
       "name": "小白签",
-      "category": "签名工具",
+      "category": "自签",
       "subtitle": "内置免费版证书的签名工具",
       "version": "",
       "icon": "",
@@ -122,7 +123,7 @@
     {
       "id": "reczz28pNJ4az4rV",
       "name": "巨魔",
-      "category": "签名工具",
+      "category": "巨魔专用",
       "subtitle": "TrollStore 巨魔安装方式",
       "version": "",
       "icon": "",
@@ -174,7 +175,7 @@
     {
       "id": "reczz28pNJ4az4jU",
       "name": "轻松签",
-      "category": "签名工具",
+      "category": "自签",
       "subtitle": "内置免费版证书的签名工具",
       "version": "",
       "icon": "",
