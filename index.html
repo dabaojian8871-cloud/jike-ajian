@@ -112,7 +112,7 @@ footer{margin-top:44px;color:var(--muted);font-size:12px;line-height:1.8;border-
 <main class="wrap" id="main"></main>
 
 <footer class="wrap">
-  <p>本站仅做应用信息整理与教程分享，下载与安装请自行评估风险；应用版权归原作者所有。</p>
+  <p>免责声明：本站为 iOS 工具与应用分享，仅供学习交流，版权归原作者所有，请支持正版；下载后请于 24 小时内删除，使用风险自担，如有侵权请联系删除。</p>
   <p id="updated"></p>
 </footer>
 
@@ -222,7 +222,6 @@ function render(){
     main.innerHTML=`<section class="hero"><h1>收藏</h1><p>保存在当前浏览器里，不用注册账号</p></section>
     <section class="section">${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">还没有收藏，点开应用详情就能收藏</div>`}</section>`;
   }
-  main.innerHTML+=`<p class="disclaimer">免责声明：本站为 iOS 工具与应用分享，仅供学习交流，版权归原作者所有，请支持正版；下载后请于 24 小时内删除，使用风险自担，如有侵权请联系删除。</p>`;
   $("#updated").textContent=DATA.updatedAt?`数据更新于 ${DATA.updatedAt.slice(0,16).replace("T"," ")} · 极客阿见`:"极客阿见";
 }
 
