@@ -158,8 +158,8 @@ function cardHtml(app){
 }
 function sortedApps(list){
   const arr=[...list];
-  if(sort==="hot")arr.sort((a,b)=>(b.hot||0)-(a.hot||0));
-  else arr.sort((a,b)=>String(b.updatedAt||"").localeCompare(String(a.updatedAt||""))||(b.hot||0)-(a.hot||0));
+  if(sort==="hot")arr.sort((a,b)=>((a.hot>=1&&a.hot<=10)?a.hot:99)-((b.hot>=1&&b.hot<=10)?b.hot:99));
+  else arr.sort((a,b)=>String(b.updatedAt||"").localeCompare(String(a.updatedAt||"")));
   return arr;
 }
 function filtered(list){
@@ -178,7 +178,7 @@ function render(){
   renderNav();
   const main=$("#main");const apps=DATA.apps||[];
   if(tab==="featured"){
-    const hot=sortedApps(apps).slice(0,10);
+    const hot=apps.filter(a=>a.hot>=1&&a.hot<=10).sort((a,b)=>a.hot-b.hot).slice(0,10);
     const list=sortedApps(filtered(apps));
     main.innerHTML=`
     <section class="hero"><h1>iOS 实用应用精选</h1><p>签名工具、实用小技巧，极客阿见帮你整理好了</p>
@@ -193,9 +193,9 @@ function render(){
       <button onclick="shareSite()">↗ 分享本站</button>
       <a href="x-safari-https://dabaojian8871-cloud.github.io/jike-ajian/" onclick="return safariTip(event)"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#fff" stroke="#1c7ef2" stroke-width="2.5"/><g stroke="#9db8d2" stroke-width="1.6"><path d="M24 6v5M24 37v5M6 24h5M37 24h5M11.3 11.3l3.5 3.5M33.2 33.2l3.5 3.5M36.7 11.3l-3.5 3.5M14.8 33.2l-3.5 3.5"/></g><polygon points="24,24 33,15 27,27" fill="#ff3b30"/><polygon points="24,24 15,33 21,21" fill="#e8eef5"/><circle cx="24" cy="24" r="2.4" fill="#5b6b7c"/></svg> Safari 中打开网站</a>
     </div>
-    <section class="section"><div class="section-head"><h2>今日热度</h2></div>
-      <div class="hotband">${hot.map((a,i)=>`<div class="hotitem" onclick="openApp('${esc(a.id)}')"><span class="rank">${i+1}</span>${iconHtml(a)}<div class="nm">${esc(a.name)}</div></div>`).join("")}</div>
-    </section>
+    ${hot.length?`<section class="section"><div class="section-head"><h2>今日热度</h2></div>
+      <div class="hotband">${hot.map(a=>`<div class="hotitem" onclick="openApp('${esc(a.id)}')"><span class="rank">${a.hot}</span>${iconHtml(a)}<div class="nm">${esc(a.name)}</div></div>`).join("")}</div>
+    </section>`:""}
     <section class="section" id="results"><div class="section-head"><h2>应用库</h2><span class="spacer"></span>${sortBtns()}</div>
       ${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">没找到这个应用，换个关键词试试</div>`}
     </section>

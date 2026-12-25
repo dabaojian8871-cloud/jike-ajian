@@ -129,7 +129,13 @@ def record_to_app(token, record, icons_dir):
     updated_iso = ""
     if isinstance(updated, (int, float)) and updated > 0:
         updated_iso = datetime.fromtimestamp(updated / 1000, tz=timezone.utc).date().isoformat()
-    hot = fields.get("热度")
+    hot_raw = fields.get("热度")
+    try:
+        hot = int(float(hot_raw)) if hot_raw not in (None, "") else 0
+    except (TypeError, ValueError):
+        hot = 0
+    if not 1 <= hot <= 10:
+        hot = 0
     return {
         "id": slug,
         "name": name,
@@ -166,7 +172,7 @@ def main():
     token = tenant_token(app_id, app_secret)
     records = list_records(token, base_token, table_id)
     apps = [a for a in (record_to_app(token, r, args.icons_dir) for r in records) if a]
-    apps.sort(key=lambda a: (-a["hot"], a["name"]))
+    apps.sort(key=lambda a: (a["hot"] if a["hot"] else 99, a["name"]))
     categories = sorted({a["category"] for a in apps})
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
