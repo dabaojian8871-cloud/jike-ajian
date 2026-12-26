@@ -1,10 +1,11 @@
 {
-  "updatedAt": "2026-12-26T10:50:17.604052+00:00",
+  "updatedAt": "2026-12-26T12:50:26.855980+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
     "影音娱乐",
     "插件",
+    "纯净砸壳",
     "自签"
   ],
   "videoTutorials": {},
@@ -63,6 +64,25 @@
       "updatedAt": ""
     },
     {
+      "id": "fbk",
+      "name": "FBK",
+      "category": "纯净砸壳",
+      "subtitle": "Facebook 纯净砸壳版",
+      "version": "",
+      "icon": "icons/fbk.png",
+      "description": "Facebook 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
+      "downloadUrl": "https://drive.uc.cn/s/5336bffc643b4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-26"
+    },
+    {
       "id": "facet",
       "name": "Facet",
       "category": "插件",
@@ -112,6 +132,44 @@
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
+    },
+    {
+      "id": "tk",
+      "name": "TK",
+      "category": "纯净砸壳",
+      "subtitle": "TikTok 纯净砸壳版",
+      "version": "",
+      "icon": "icons/tk.png",
+      "description": "TikTok 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
+      "downloadUrl": "https://drive.uc.cn/s/18c76a2f46884?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "ins",
+      "name": "ins",
+      "category": "纯净砸壳",
+      "subtitle": "Instagram 纯净砸壳版",
+      "version": "",
+      "icon": "icons/ins.png",
+      "description": "Instagram 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
+      "downloadUrl": "https://drive.uc.cn/s/194db3d7d8ff4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "reczz28pNJ4az4ea",
