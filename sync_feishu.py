@@ -196,7 +196,7 @@ def main():
             name = text_of(f.get("昵称")).strip()
             content = text_of(f.get("留言内容")).strip()
             if name and content:
-                ts = f.get("提交时间") or r.get("created_time")
+                ts = f.get("创建时间") or f.get("提交时间") or r.get("created_time")
                 when = ""
                 if isinstance(ts, (int, float)) and ts:
                     from datetime import timedelta
