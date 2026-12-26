@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:31:12.016317+00:00",
+  "updatedAt": "2026-12-26T08:42:15.155009+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -163,6 +163,24 @@
       "icon": "icons/reczz28pnxjzLJin.png",
       "description": "巨魔专用虚拟定位工具，净化版。地图选点或搜索地点，一键把手机定位改到指定位置。用巨魔 TrollStore 安装，签名长期有效不用续签。仅供学习交流，请勿用于违规打卡等用途。",
       "downloadUrl": "https://drive.uc.cn/s/26278acbc5e54",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "installMethods": [
+        "巨魔安装"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-25"
+    },
+    {
+      "id": "reczz28q7CgTNfVT",
+      "name": "巨魔录音",
+      "category": "巨魔专用",
+      "subtitle": "通话录音，巨魔安装长期有效",
+      "version": "6.0.3",
+      "icon": "icons/reczz28q7CgTNfVT.png",
+      "description": "巨魔专用通话录音工具（AudioRecorder）。用巨魔 TrollStore 安装后可录制通话，签名长期有效不用续签。仅供学习交流，录音请遵守当地法律法规并告知对方。",
+      "downloadUrl": "https://drive.uc.cn/s/89ad018cfc774?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
