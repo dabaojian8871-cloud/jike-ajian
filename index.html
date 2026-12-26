@@ -99,6 +99,28 @@ footer{margin-top:44px;color:var(--muted);font-size:12px;line-height:1.8;border-
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);background:var(--text);color:var(--bg);padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:40;max-width:88vw;text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%)}
 .tut{display:flex;align-items:center;gap:13px;background:var(--surface2);border-radius:15px;padding:15px;margin-top:10px;cursor:pointer}
+
+.guide-bg{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:35;display:none;align-items:flex-end;justify-content:center}
+.guide-bg.open{display:flex}
+.guide{background:var(--surface);width:min(570px,100%);max-height:90vh;overflow:auto;border-radius:28px 28px 0 0;padding:24px}
+@media(min-width:641px){.guide-bg{align-items:center}.guide{border-radius:28px}}
+.guide .ghead{display:flex;gap:14px;align-items:center}
+.guide .gicon{width:52px;height:52px;border-radius:15px;background:linear-gradient(135deg,#0a84ff,#5e5ce6);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;flex:none}
+.guide h2{font-size:21px}.guide .gsub{color:var(--muted);font-size:13px;margin-top:3px}
+.guide .warn{margin-top:16px;background:rgba(255,159,10,.13);border:1px solid rgba(255,159,10,.55);color:#c77400;border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.6}
+html[data-theme=dark] .guide .warn{color:#ffb340}
+.guide .signcard{margin-top:16px;border:1px solid var(--border);border-radius:20px;padding:22px 18px;text-align:center;cursor:pointer;background:var(--surface)}
+.guide .signcard .sicon{width:72px;height:72px;margin:0 auto;border-radius:18px;background:linear-gradient(135deg,#30d158,#0a84ff);color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center}
+.guide .signcard b{display:block;font-size:18px;margin-top:12px}
+.guide .signcard .domain{color:var(--muted);font-family:ui-monospace,monospace;font-size:13px;margin-top:4px}
+.guide .signcard .go{display:inline-block;margin-top:14px;background:rgba(10,132,255,.14);color:#0a84ff;font-weight:700;font-size:14px;padding:9px 20px;border-radius:999px}
+.guide .stepsbox{margin-top:16px;background:rgba(10,132,255,.1);border-radius:16px;padding:15px 16px;font-size:14px;line-height:1.75;color:var(--text)}
+.guide .stepsbox b{display:block;margin-bottom:4px}
+.guide .bigbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:16px;padding:16px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit;margin-top:14px;background:#14213d;color:#fff}
+html[data-theme=dark] .guide .bigbtn{background:#2c3e63}
+.guide .step{display:flex;gap:13px;margin-top:18px}
+.guide .step .num{width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--accent-text);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;flex:none;margin-top:1px}
+.guide .step b{font-size:15px}.guide .step p{color:var(--muted);font-size:13.5px;line-height:1.65;margin-top:3px}
 .tut b{font-size:15px}.tut p{color:var(--muted);font-size:13px;margin-top:2px}
 </style>
 </head>
@@ -119,6 +141,7 @@ footer{margin-top:44px;color:var(--muted);font-size:12px;line-height:1.8;border-
 <div class="bottomnav"><div id="bottomnav"></div></div>
 
 <div class="modal-bg" id="modalbg"><div class="modal" id="modal"></div></div>
+<div class="guide-bg" id="guidebg"><div class="guide" id="guide"></div></div>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -305,6 +328,7 @@ function openApp(id){
     <button class="btn-primary" onclick="getApp('${esc(a.id)}')">获取</button>
     <button class="btn-ghost" onclick="toggleSave('${esc(a.id)}')">${saved.has(a.id)?"取消收藏":"收藏"}</button>
     <button class="btn-ghost" onclick="openTutorial('${esc(a.id)}')">看教程</button>
+    <button class="btn-ghost" onclick="openInstallGuide()">安装教程</button>
   </div>
   <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
   <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
@@ -314,6 +338,40 @@ function openApp(id){
   ${same.length?`<h3>同类推荐</h3><div class="grid">${same.map(cardHtml).join("")}</div>`:""}`;
   $("#modalbg").classList.add("open");
 }
+
+function openInstallGuide(){
+  $("#guide").innerHTML=`<button class="close" onclick="closeGuide()">✕</button>
+  <div class="ghead"><div class="gicon">▦</div><div><h2>iOS 安装教程</h2><div class="gsub">免费版签名工具入口 · 任选一款安装</div></div></div>
+  <div class="warn">⚠ 免费版证书可能掉签，掉签后应用会闪退打不开，重新签名安装即可；想要更稳定可以用稳定版自签。</div>
+  <div class="signcard" onclick="window.open('https://ipa.iosqmrj.com/','_blank')">
+    <div class="sicon">✎</div>
+    <b>签名工具免费版聚合站</b>
+    <div class="domain">ipa.iosqmrj.com</div>
+    <span class="go">前往下载 →</span>
+  </div>
+  <div class="stepsbox"><b>ⓘ 安装步骤说明</b>打开聚合站，任选一款签名工具（签牛、EZSign、全能签、轻松签等）按页面提示安装；下载描述文件后去「设置」里安装，再打开能正常使用的那一款签名工具。</div>
+  <button class="bigbtn" onclick="openImportGuide()">签名后导入软件教程 →</button>`;
+  $("#guidebg").classList.add("open");
+}
+function openImportGuide(){
+  const steps=[
+    ["在网盘里找到 IPA 文件","长按文件，点底部的「其他应用打开」。"],
+    ["保存到「文件」","在分享菜单里选「保存到“文件”」。"],
+    ["位置选「我的 iPhone」","不要选 iCloud 云盘，存在本机才好找。"],
+    ["先装好签名工具","还没有的话，返回上一页去聚合站装一款免费版签名工具。"],
+    ["打开签名工具导入","在签名工具里找到「导入文件」（一般在设置或文件页）。"],
+    ["选中刚保存的 IPA","点右上角蓝色 √ 确认导入。"],
+    ["点「签名」","在弹出的菜单里选择签名。"],
+    ["立即签名并安装","点「立即签名」，签完点安装即可，桌面出现图标就装好了。"]
+  ];
+  $("#guide").innerHTML=`<button class="close" onclick="openInstallGuide()">←</button>
+  <div class="ghead"><div class="gicon">⇪</div><div><h2>签名后导入软件教程</h2><div class="gsub">以网盘下载的 IPA 为例，签名工具任选一款</div></div></div>
+  ${steps.map((st,i)=>`<div class="step"><div class="num">${i+1}</div><div><b>${st[0]}</b><p>${st[1]}</p></div></div>`).join("")}
+  <button class="bigbtn" onclick="window.open('https://ipa.iosqmrj.com/','_blank')">去聚合站装签名工具 →</button>`;
+  $("#guidebg").classList.add("open");
+}
+function closeGuide(){$("#guidebg").classList.remove("open")}
+$("#guidebg").addEventListener("click",e=>{if(e.target.id==="guidebg")closeGuide()});
 function closeModal(){$("#modalbg").classList.remove("open")}
 $("#modalbg").addEventListener("click",e=>{if(e.target.id==="modalbg")closeModal()});
 $("#themebtn").onclick=()=>{
