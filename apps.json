@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:42:15.155009+00:00",
+  "updatedAt": "2026-12-26T09:16:04.647828+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -7,6 +7,7 @@
     "插件",
     "自签"
   ],
+  "videoTutorials": {},
   "apps": [
     {
       "id": "reczz28pNJ4az4Qc",
@@ -20,11 +21,12 @@
       "tutorialUrl": "http://www.baidu.com",
       "tutorialType": "文字教程",
       "tutorialText": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
+      "videoTutorial": "",
       "installMethods": [
         "自签"
       ],
       "hot": 1,
-      "updatedAt": "2026-12-23"
+      "updatedAt": "2026-12-24"
     },
     {
       "id": "altload",
@@ -38,6 +40,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -54,6 +57,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -70,6 +74,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -86,6 +91,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -102,6 +108,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -118,6 +125,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -134,6 +142,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -150,6 +159,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -166,11 +176,12 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [
         "巨魔安装"
       ],
       "hot": 0,
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "reczz28q7CgTNfVT",
@@ -184,11 +195,12 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [
         "巨魔安装"
       ],
       "hot": 0,
-      "updatedAt": "2026-12-25"
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "reczz28pNJ4az56J",
@@ -202,6 +214,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
@@ -218,6 +231,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
+      "videoTutorial": "",
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
