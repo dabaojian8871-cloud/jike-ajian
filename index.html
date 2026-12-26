@@ -155,7 +155,7 @@ html[data-theme=dark] .guide .ezpoints span{color:#4be07f}
 .msghead h3{font-size:19px}
 .msg{padding:14px 0;border-top:1px solid var(--border)}
 .msg:first-of-type{margin-top:8px}
-.msg b{font-size:14px}.msg p{color:var(--muted);font-size:14px;line-height:1.65;margin-top:4px;white-space:pre-wrap;word-break:break-word}
+.msg b{font-size:14px}.msg time{color:var(--muted);font-size:12px;margin-left:8px}.msg p{color:var(--muted);font-size:14px;line-height:1.65;margin-top:4px;white-space:pre-wrap;word-break:break-word}
 .msgempty{color:var(--muted);font-size:14px;padding:16px 0 4px}
 .contactbtn{border:0;background:linear-gradient(135deg,#0a84ff,#5e5ce6);color:#fff;font-family:inherit;font-size:15px;font-weight:700;padding:13px 24px;border-radius:999px;cursor:pointer;white-space:nowrap;box-shadow:0 8px 20px rgba(10,132,255,.35)}
 .guide .qrimg{width:100%;border-radius:16px;display:block;margin-top:8px}
@@ -247,7 +247,7 @@ function renderNav(){
 function renderMessages(){
   const box=document.querySelector("#msglist");if(!box)return;
   const ms=DATA.messages||[];
-  box.innerHTML=ms.length?ms.map(m=>`<div class="msg"><b>${esc(m.name)}</b><p>${esc(m.content)}</p></div>`).join(""):"";const hint=document.querySelector("#msghint");if(hint)hint.style.display=ms.length?"none":"";
+  box.innerHTML=ms.length?ms.map(m=>`<div class="msg"><b>${esc(m.name)}</b>${m.time?`<time>${esc(m.time)}</time>`:""}<p>${esc(m.content)}</p></div>`).join(""):"";const hint=document.querySelector("#msghint");if(hint)hint.style.display=ms.length?"none":"";
 }
 function render(){renderMessages();
   renderNav();

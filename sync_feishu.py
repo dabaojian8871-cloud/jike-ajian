@@ -196,7 +196,12 @@ def main():
             name = text_of(f.get("昵称")).strip()
             content = text_of(f.get("留言内容")).strip()
             if name and content:
-                messages.append({"name": name, "content": content})
+                ts = f.get("提交时间") or r.get("created_time")
+                when = ""
+                if isinstance(ts, (int, float)) and ts:
+                    from datetime import timedelta
+                    when = (datetime.fromtimestamp(ts / 1000, timezone.utc) + timedelta(hours=8)).strftime("%Y-%m-%d %H:%M")
+                messages.append({"name": name, "content": content, "time": when})
     except Exception as e:
         print(f"留言板读取失败（不影响应用同步）：{e}")
     payload = {
