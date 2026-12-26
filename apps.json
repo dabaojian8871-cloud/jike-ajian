@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:19:44.004569+00:00",
+  "updatedAt": "2026-12-26T08:31:12.016317+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -158,10 +158,10 @@
       "id": "reczz28pnxjzLJin",
       "name": "巨魔定位",
       "category": "巨魔专用",
-      "subtitle": "",
-      "version": "",
-      "icon": "",
-      "description": "",
+      "subtitle": "虚拟定位，地图选点加搜索",
+      "version": "1.3.7",
+      "icon": "icons/reczz28pnxjzLJin.png",
+      "description": "巨魔专用虚拟定位工具，净化版。地图选点或搜索地点，一键把手机定位改到指定位置。用巨魔 TrollStore 安装，签名长期有效不用续签。仅供学习交流，请勿用于违规打卡等用途。",
       "downloadUrl": "https://drive.uc.cn/s/26278acbc5e54",
       "tutorialUrl": "",
       "tutorialType": "",
@@ -170,7 +170,7 @@
         "巨魔安装"
       ],
       "hot": 0,
-      "updatedAt": ""
+      "updatedAt": "2026-12-25"
     },
     {
       "id": "reczz28pNJ4az56J",
