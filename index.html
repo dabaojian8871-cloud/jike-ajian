@@ -191,15 +191,15 @@ html[data-theme=dark] .guide .ezpoints span{color:#4be07f}
 <div class="toast" id="toast"></div>
 
 <script>
-const FALLBACK = {categories:["实用工具","影音娱乐","纯净砸壳","游戏","壁纸","插件","巨魔专用","自签"],apps:[
+const FALLBACK = {categories:["实用工具","影音娱乐","纯净砸壳","游戏","壁纸","插件","巨魔专用"],apps:[
 {id:"qianniu",name:"签牛",category:"自签",subtitle:"内置免费版证书，不定期更新有效证书",version:"",icon:"",description:"手机上就能给 IPA 签名安装，内置免费版证书，签牛还会不定期更新有效证书。",downloadUrl:"",tutorialUrl:"",hot:100,updatedAt:""},
 {id:"guoduo",name:"果多",category:"影音娱乐",subtitle:"短剧应用，支持投屏和电视联动",version:"2.0",icon:"",description:"短剧应用，自动连播、竖滑切换，支持投屏和电视联动。",downloadUrl:"",tutorialUrl:"",hot:98,updatedAt:""},
 {id:"ezsign",name:"EZSign",category:"自签",subtitle:"内置免费软件源的签名工具",version:"",icon:"",description:"内置免费软件源，找应用、下载、签名安装一条龙。",downloadUrl:"",tutorialUrl:"",hot:95,updatedAt:""}
 ]};
 const TABS=[["featured","精选","★"],["catalog","分类","▦"],["topics","教程","◆"],["saved","收藏","♥"]];
 const TOPICS=[
- {name:"签名工具合集",desc:"签牛、EZSign、全能签、轻松签、小白签、巨魔都在这",filter:a=>a.category==="自签"||a.category==="巨魔专用"},
- {name:"新手自签入门",desc:"先装签名工具，再装你想要的应用",filter:a=>a.category==="自签"||a.category==="巨魔专用"||a.category==="实用工具"},
+ {name:"签名工具合集",desc:"签牛、EZSign、全能签、轻松签、小白签、巨魔都在这",filter:a=>a.category==="实用工具"||a.category==="巨魔专用"},
+ {name:"新手自签入门",desc:"先装签名工具，再装你想要的应用",filter:a=>a.category==="实用工具"||a.category==="巨魔专用"||a.category==="实用工具"},
  {name:"极客阿见视频同款",desc:"短视频里分享过的应用",filter:()=>true}];
 const TUTORIALS=[
  ["自签入门教程","从装签名工具到装好第一个应用"],
@@ -276,7 +276,7 @@ function render(){renderMessages();
     </section>
 `;
   }else if(tab==="catalog"&&!currentCat){
-    const cats=["实用工具","影音娱乐","纯净砸壳","游戏","壁纸","插件","巨魔专用","自签"];
+    const cats=["实用工具","影音娱乐","纯净砸壳","游戏","壁纸","插件","巨魔专用"];
     main.innerHTML=`<section class="hero"><h1>分类</h1><p>共 ${apps.length} 款应用</p></section>
     <section class="section"><div class="catgrid">${cats.map(c=>`<div class="catcard" onclick="openCat('${esc(c)}')"><h3>${esc(c)}</h3><p>${apps.filter(a=>a.category===c).length} 款应用</p></div>`).join("")}</div></section>`;
   }else if(tab==="catalog"&&currentCat){
