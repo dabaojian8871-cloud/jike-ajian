@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:13:34.851235+00:00",
+  "updatedAt": "2026-12-26T13:41:07.603840+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -64,12 +64,12 @@
       "updatedAt": ""
     },
     {
-      "id": "fbk",
-      "name": "FBK",
+      "id": "facebook",
+      "name": "Facebook",
       "category": "纯净砸壳",
       "subtitle": "Facebook 纯净砸壳版",
       "version": "590.1.0",
-      "icon": "icons/fbk.png",
+      "icon": "icons/facebook.png",
       "description": "Facebook 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
       "downloadUrl": "https://drive.uc.cn/s/5336bffc643b4?public=1",
       "tutorialUrl": "",
@@ -98,6 +98,25 @@
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "category": "纯净砸壳",
+      "subtitle": "Instagram 纯净砸壳版",
+      "version": "458.0.0",
+      "icon": "icons/instagram.png",
+      "description": "Instagram 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
+      "downloadUrl": "https://drive.uc.cn/s/194db3d7d8ff4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "roam-control",
@@ -134,33 +153,14 @@
       "updatedAt": ""
     },
     {
-      "id": "tk",
-      "name": "TK",
+      "id": "tiktok",
+      "name": "TikTok",
       "category": "纯净砸壳",
       "subtitle": "TikTok 纯净砸壳版",
       "version": "48.1.0",
-      "icon": "icons/tk.png",
+      "icon": "icons/tiktok.png",
       "description": "TikTok 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
       "downloadUrl": "https://drive.uc.cn/s/18c76a2f46884?public=1",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-26"
-    },
-    {
-      "id": "ins",
-      "name": "ins",
-      "category": "纯净砸壳",
-      "subtitle": "Instagram 纯净砸壳版",
-      "version": "458.0.0",
-      "icon": "icons/ins.png",
-      "description": "Instagram 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
-      "downloadUrl": "https://drive.uc.cn/s/194db3d7d8ff4?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
