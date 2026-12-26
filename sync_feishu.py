@@ -17,7 +17,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 API = "https://open.feishu.cn/open-apis"
 
@@ -128,7 +128,7 @@ def record_to_app(token, record, icons_dir):
     updated = fields.get("更新时间")
     updated_iso = ""
     if isinstance(updated, (int, float)) and updated > 0:
-        updated_iso = datetime.fromtimestamp(updated / 1000, tz=timezone.utc).date().isoformat()
+        updated_iso = datetime.fromtimestamp(updated / 1000, tz=timezone(timedelta(hours=8))).date().isoformat()
     hot_raw = fields.get("热度")
     try:
         hot = int(float(hot_raw)) if hot_raw not in (None, "") else 0
@@ -148,6 +148,9 @@ def record_to_app(token, record, icons_dir):
         "tutorialUrl": link_of(fields.get("教程链接")),
         "tutorialType": text_of(fields.get("教程类型")),
         "tutorialText": text_of(fields.get("教程文字")),
+        "videoTutorial": text_of(fields.get("视频教程编号")),
+        "_video1": link_of(fields.get("视频教程1链接")),
+        "_video2": link_of(fields.get("视频教程2链接")),
         "installMethods": [str(x).strip() for x in (fields.get("安装方式") or []) if str(x).strip()] if isinstance(fields.get("安装方式"), list) else ([text_of(fields.get("安装方式"))] if text_of(fields.get("安装方式")) else []),
         "hot": hot if isinstance(hot, (int, float)) else 0,
         "updatedAt": updated_iso,
@@ -174,9 +177,19 @@ def main():
     apps = [a for a in (record_to_app(token, r, args.icons_dir) for r in records) if a]
     apps.sort(key=lambda a: (a["hot"] if a["hot"] else 99, a["name"]))
     categories = sorted({a["category"] for a in apps})
+    video_tutorials = {}
+    for a in apps:
+        if a.get("_video1") and "1" not in video_tutorials:
+            video_tutorials["1"] = a["_video1"]
+        if a.get("_video2") and "2" not in video_tutorials:
+            video_tutorials["2"] = a["_video2"]
+    for a in apps:
+        a.pop("_video1", None)
+        a.pop("_video2", None)
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "categories": categories,
+        "videoTutorials": video_tutorials,
         "apps": apps,
     }
     with open(args.out, "w", encoding="utf-8") as f:
