@@ -177,7 +177,7 @@ html[data-theme=dark] .guide .ezpoints span{color:#4be07f}
 <main class="wrap" id="main"></main>
 
 <section class="wrap"><div class="contactcard"><div class="ctext"><h3>投稿 / 交流</h3></div><button class="contactbtn" onclick="openWechat()">关注公众号</button></div></section>
-<section class="wrap"><div class="msgcard"><div class="msghead"><div style="display:flex;align-items:baseline;gap:10px;min-width:0"><h3>留言板</h3><span id="msghint" style="color:var(--muted);font-size:14px;white-space:nowrap">想要什么软件请留言</span></div><a class="contactbtn" style="text-decoration:none" href="https://aviqss8kms2.feishu.cn/share/base/form/shrcnU8K0Nh7C82mln8vTv2vKPg" target="_blank" rel="noopener">写留言</a></div><div id="msglist"></div></div></section>
+<section class="wrap"><div class="msgcard"><div class="msghead"><div style="display:flex;align-items:baseline;gap:10px;min-width:0"><h3>留言板</h3><span id="msghint" style="color:var(--muted);font-size:14px;white-space:nowrap">想要啥软件请留言</span></div><a class="contactbtn" style="text-decoration:none" href="https://aviqss8kms2.feishu.cn/share/base/form/shrcnU8K0Nh7C82mln8vTv2vKPg" target="_blank" rel="noopener">写留言</a></div><div id="msglist"></div></div></section>
 <button id="topbtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 顶部</button>
 <footer class="wrap">
   <p>免责声明：本站为 iOS 工具与应用分享，仅供学习交流，版权归原作者所有，请支持正版；下载后请于 24 小时内删除，使用风险自担，如有侵权请联系删除。</p>
@@ -247,7 +247,7 @@ function renderNav(){
 function renderMessages(){
   const box=document.querySelector("#msglist");if(!box)return;
   const ms=DATA.messages||[];
-  box.innerHTML=ms.length?ms.map(m=>`<div class="msg"><b>${esc(m.name)}</b>${m.time?`<time>${esc(m.time)}</time>`:""}<p>${esc(m.content)}</p></div>`).join(""):"";const hint=document.querySelector("#msghint");if(hint)hint.style.display=ms.length?"none":"";
+  box.innerHTML=ms.length?ms.map(m=>`<div class="msg"><b>${esc(m.name)}</b>${m.time?`<time>${esc(m.time)}</time>`:""}<p>${esc(m.content)}</p></div>`).join(""):"";
 }
 function render(){renderMessages();
   renderNav();
