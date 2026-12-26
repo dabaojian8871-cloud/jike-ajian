@@ -186,11 +186,25 @@ def main():
     for a in apps:
         a.pop("_video1", None)
         a.pop("_video2", None)
+    messages = []
+    msg_table = os.environ.get("FEISHU_MSG_TABLE_ID", "tbl6ytFQHkLFa1xI").strip()
+    try:
+        for r in list_records(token, base_token, msg_table):
+            f = r.get("fields", {})
+            if not f.get("是否展示"):
+                continue
+            name = text_of(f.get("昵称")).strip()
+            content = text_of(f.get("留言内容")).strip()
+            if name and content:
+                messages.append({"name": name, "content": content})
+    except Exception as e:
+        print(f"留言板读取失败（不影响应用同步）：{e}")
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "categories": categories,
         "videoTutorials": video_tutorials,
         "apps": apps,
+        "messages": messages,
     }
     with open(args.out, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)

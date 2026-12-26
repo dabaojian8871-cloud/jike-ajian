@@ -149,6 +149,14 @@ html[data-theme=dark] .guide .ezpoints span{color:#4be07f}
 .pager .dots{color:var(--muted)}
 .contactcard{margin:22px 0 8px;background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:20px 22px;display:flex;gap:16px;align-items:center;justify-content:space-between}
 .contactcard h3{font-size:19px}.contactcard p{color:var(--muted);font-size:14px;margin-top:6px;line-height:1.6}
+
+.msgcard{margin:14px 0 8px;background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:20px 22px}
+.msghead{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.msghead h3{font-size:19px}
+.msg{padding:14px 0;border-top:1px solid var(--border)}
+.msg:first-of-type{margin-top:8px}
+.msg b{font-size:14px}.msg p{color:var(--muted);font-size:14px;line-height:1.65;margin-top:4px;white-space:pre-wrap;word-break:break-word}
+.msgempty{color:var(--muted);font-size:14px;padding:16px 0 4px}
 .contactbtn{border:0;background:linear-gradient(135deg,#0a84ff,#5e5ce6);color:#fff;font-family:inherit;font-size:15px;font-weight:700;padding:13px 24px;border-radius:999px;cursor:pointer;white-space:nowrap;box-shadow:0 8px 20px rgba(10,132,255,.35)}
 .guide .qrimg{width:100%;border-radius:16px;display:block;margin-top:8px}
 .contactcard .ctext{flex:1;min-width:200px}
@@ -169,6 +177,7 @@ html[data-theme=dark] .guide .ezpoints span{color:#4be07f}
 <main class="wrap" id="main"></main>
 
 <section class="wrap"><div class="contactcard"><div class="ctext"><h3>投稿 / 交流</h3></div><button class="contactbtn" onclick="openWechat()">关注公众号</button></div></section>
+<section class="wrap"><div class="msgcard"><div class="msghead"><h3>留言板</h3><a class="contactbtn" style="text-decoration:none" href="https://aviqss8kms2.feishu.cn/share/base/form/shrcnU8K0Nh7C82mln8vTv2vKPg" target="_blank" rel="noopener">写留言</a></div><div id="msglist"><div class="msgempty">还没有留言，来写第一条吧</div></div></div></section>
 <button id="topbtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 顶部</button>
 <footer class="wrap">
   <p>免责声明：本站为 iOS 工具与应用分享，仅供学习交流，版权归原作者所有，请支持正版；下载后请于 24 小时内删除，使用风险自担，如有侵权请联系删除。</p>
@@ -234,7 +243,13 @@ function renderNav(){
   $("#topnav").innerHTML=TABS.map(([k,n])=>`<button class="${tab===k?"active":""}" onclick="setTab('${k}')">${n}</button>`).join("");
   $("#bottomnav").innerHTML=TABS.map(([k,n,ic])=>`<button class="${tab===k?"active":""}" onclick="setTab('${k}')"><span class="ic">${ic}</span>${n}${k==="saved"&&saved.size?` (${saved.size})`:""}</button>`).join("");
 }
-function render(){
+
+function renderMessages(){
+  const box=document.querySelector("#msglist");if(!box)return;
+  const ms=DATA.messages||[];
+  box.innerHTML=ms.length?ms.map(m=>`<div class="msg"><b>${esc(m.name)}</b><p>${esc(m.content)}</p></div>`).join(""):`<div class="msgempty">还没有留言，来写第一条吧</div>`;
+}
+function render(){renderMessages();
   renderNav();
   const main=$("#main");const apps=DATA.apps||[];
   if(tab==="featured"){
