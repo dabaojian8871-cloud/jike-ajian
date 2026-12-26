@@ -187,7 +187,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
 function iconHtml(app,cls=""){
-  if(app.icon) return `<img class="appicon ${cls}" src="${esc(app.icon)}" alt="${esc(app.name)}">`;
+  if(app.icon) return `<img class="appicon ${cls}" src="${esc(app.icon)}?v=${esc((DATA.updatedAt||"").slice(0,16))}" alt="${esc(app.name)}">`;
   let h=0;for(const c of app.name)h=(h*31+c.codePointAt(0))%997;
   const g=GRADIENTS[h%GRADIENTS.length];
   return `<div class="appicon ${cls}" style="background:linear-gradient(135deg,${g[0]},${g[1]})">${esc(app.name.slice(0,1))}</div>`;
