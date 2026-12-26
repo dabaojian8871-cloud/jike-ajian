@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:16:04.647828+00:00",
+  "updatedAt": "2026-12-26T10:45:24.161463+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -203,6 +203,26 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "id": "reczz28q9ISP1ILd",
+      "name": "抖多",
+      "category": "影音娱乐",
+      "subtitle": "抖音第三方客户端，后台播放",
+      "version": "3.3.0",
+      "icon": "icons/reczz28q9ISP1ILd.png",
+      "description": "第三方抖音客户端，原生 SwiftUI。推荐、关注、直播整页上下滑，评论、私信、作者主页都能用；四种界面可选，支持后台播放和锁屏控制，视频本地缓存打开就播。需 iOS 26 以上。软件已内置在 EZSign 免费软件源里，装好签名工具就能下载签名安装。",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签",
+        "稳定版自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-26"
+    },
+    {
       "id": "reczz28pNJ4az56J",
       "name": "果多",
       "category": "影音娱乐",
@@ -235,6 +255,26 @@
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
+    },
+    {
+      "id": "reczz28q9GaQZZLT",
+      "name": "音多",
+      "category": "影音娱乐",
+      "subtitle": "多平台音乐聚合播放器",
+      "version": "2.3",
+      "icon": "icons/reczz28q9GaQZZLT.png",
+      "description": "多平台音乐聚合播放器，支持网易云、QQ、酷狗、汽水、波点，在同一个界面里搜、听、下载。Metal 鱼池歌词特效，锦鲤在水里游、歌词落水。需 iOS 17 以上。软件已内置在 EZSign 免费软件源里，装好签名工具就能下载签名安装。",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签",
+        "稳定版自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-26"
     }
   ]
 }
