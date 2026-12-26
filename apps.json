@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:50:26.855980+00:00",
+  "updatedAt": "2026-12-26T13:13:34.851235+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -68,7 +68,7 @@
       "name": "FBK",
       "category": "纯净砸壳",
       "subtitle": "Facebook 纯净砸壳版",
-      "version": "",
+      "version": "590.1.0",
       "icon": "icons/fbk.png",
       "description": "Facebook 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
       "downloadUrl": "https://drive.uc.cn/s/5336bffc643b4?public=1",
@@ -138,7 +138,7 @@
       "name": "TK",
       "category": "纯净砸壳",
       "subtitle": "TikTok 纯净砸壳版",
-      "version": "",
+      "version": "48.1.0",
       "icon": "icons/tk.png",
       "description": "TikTok 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
       "downloadUrl": "https://drive.uc.cn/s/18c76a2f46884?public=1",
@@ -157,7 +157,7 @@
       "name": "ins",
       "category": "纯净砸壳",
       "subtitle": "Instagram 纯净砸壳版",
-      "version": "",
+      "version": "458.0.0",
       "icon": "icons/ins.png",
       "description": "Instagram 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
       "downloadUrl": "https://drive.uc.cn/s/194db3d7d8ff4?public=1",
