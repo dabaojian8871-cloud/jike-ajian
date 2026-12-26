@@ -109,7 +109,7 @@ footer{margin-top:44px;color:var(--muted);font-size:12px;line-height:1.8;border-
 .guide h2{font-size:21px}.guide .gsub{color:var(--muted);font-size:13px;margin-top:3px}
 .guide .warn{margin-top:16px;background:rgba(255,159,10,.13);border:1px solid rgba(255,159,10,.55);color:#c77400;border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.6}
 html[data-theme=dark] .guide .warn{color:#ffb340}
-.guide .signcard{margin-top:16px;border:1px solid var(--border);border-radius:20px;padding:22px 18px;text-align:center;cursor:pointer;background:var(--surface)}
+.guide .signcard{margin-top:16px;border:1px solid rgba(94,92,230,.25);border-radius:20px;padding:22px 14px;text-align:center;cursor:pointer;background:linear-gradient(150deg,rgba(10,132,255,.16),rgba(94,92,230,.16) 55%,rgba(191,90,242,.16))}
 .guide .signcard .sicon{width:72px;height:72px;margin:0 auto;border-radius:18px;background:linear-gradient(135deg,#30d158,#0a84ff);color:#fff;font-size:34px;display:flex;align-items:center;justify-content:center}
 .guide .signcard b{display:block;font-size:18px;margin-top:12px}
 .guide .signcard .domain{color:var(--muted);font-family:ui-monospace,monospace;font-size:13px;margin-top:4px}
@@ -119,10 +119,10 @@ html[data-theme=dark] .guide .warn{color:#ffb340}
 .guide .bigbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:0;border-radius:16px;padding:16px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit;margin-top:14px;background:#14213d;color:#fff}
 html[data-theme=dark] .guide .bigbtn{background:#2c3e63}
 
-.guide .signicons{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
-.guide .signicons span{display:flex;flex-direction:column;align-items:center;gap:5px;width:62px}
-.guide .signicons img{width:54px;height:54px;border-radius:14px;object-fit:cover}
-.guide .signicons em{font-style:normal;font-size:12px;color:var(--muted)}
+.guide .signicons{display:flex;justify-content:space-between;gap:6px;flex-wrap:nowrap}
+.guide .signicons span{display:flex;flex-direction:column;align-items:center;gap:5px;flex:1;min-width:0}
+.guide .signicons img{width:min(46px,100%);aspect-ratio:1;height:auto;border-radius:12px;object-fit:cover;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.guide .signicons em{font-style:normal;font-size:11px;color:var(--muted);white-space:nowrap}
 .guide .videobtn{background:#0a84ff}
 .guide .stepimg{width:min(300px,100%);border-radius:18px;margin-top:10px;display:block}
 .guide .step{display:flex;gap:13px;margin-top:18px}
@@ -352,14 +352,14 @@ function openInstallGuide(id){
   guideAppId=id||guideAppId;
   $("#guide").innerHTML=`<button class="close" onclick="closeGuide()">✕</button>
   <div class="ghead"><div class="gicon">▦</div><div><h2>iOS 安装教程</h2><div class="gsub">免费版签名工具入口 · 任选一款安装</div></div></div>
-  <div class="warn">⚠ 免费版证书可能掉签，掉签后应用会闪退打不开，重新签名安装即可；想要更稳定可以用稳定版自签。</div>
+  <div class="warn">⚠ 免费版证书可能掉签，掉签后应用会闪退打不开；想要更稳定可以用稳定版自签。</div>
   <div class="signcard" onclick="window.open('https://ipa.iosqmrj.com/','_blank')">
     <div class="signicons">${SIGN_ICONS.map(i=>`<span><img src="${i.src}" alt="${i.name}"><em>${i.name}</em></span>`).join("")}</div>
     <b>签名工具免费版聚合站</b>
     <div class="domain">ipa.iosqmrj.com</div>
     <span class="go">前往下载 →</span>
   </div>
-  <div class="stepsbox"><b>ⓘ 安装步骤说明</b>打开聚合站，任选一款签名工具（签牛、EZSign、全能签、轻松签等）按页面提示安装；下载描述文件后去「设置」里安装，再打开能正常使用的那一款签名工具。</div>
+  <div class="stepsbox"><b>ⓘ 安装步骤说明</b>打开聚合站，任选一款签名工具（签牛、EZSign、全能签、轻松签、小白签、巨魔）按页面提示安装；安装配置文件，再安装所需的签名工具，然后再去手机设置里信任证书。</div>
   <button class="bigbtn videobtn" onclick="openVideoGuide()">▶ 视频教程</button>
   <button class="bigbtn" onclick="openImportGuide()">签名工具安装好后导入 IPA 教程 →</button>`;
   $("#guidebg").classList.add("open");
