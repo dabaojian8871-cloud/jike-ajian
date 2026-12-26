@@ -255,7 +255,7 @@ function render(){
       <div class="hotband">${hot.map(a=>`<div class="hotitem" onclick="openApp('${esc(a.id)}')"><span class="rank">${a.hot}</span>${iconHtml(a)}<div class="nm">${esc(a.name)}</div></div>`).join("")}</div>
     </section>`:""}
     <section class="section" id="results"><div class="section-head"><h2>应用库</h2><span class="spacer"></span>${sortBtns()}</div>
-      ${list.length?`<div class="grid">${list.map(cardHtml).join("")}</div>`:`<div class="empty">没找到这个应用，换个关键词试试</div>`}
+      ${list.length?`<div class="grid">${paged(list).map(cardHtml).join("")}</div>${pagerHtml(list)}`:`<div class="empty">没找到这个应用，换个关键词试试</div>`}
     </section>
 `;
   }else if(tab==="catalog"&&!currentCat){
