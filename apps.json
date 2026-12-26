@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:34:27.091495+00:00",
+  "updatedAt": "2026-12-26T08:19:44.004569+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -151,6 +151,24 @@
       "tutorialType": "",
       "tutorialText": "",
       "installMethods": [],
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "reczz28pnxjzLJin",
+      "name": "巨魔定位",
+      "category": "巨魔专用",
+      "subtitle": "",
+      "version": "",
+      "icon": "",
+      "description": "",
+      "downloadUrl": "https://drive.uc.cn/s/26278acbc5e54",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "installMethods": [
+        "巨魔安装"
+      ],
       "hot": 0,
       "updatedAt": ""
     },
