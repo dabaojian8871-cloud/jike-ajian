@@ -177,7 +177,7 @@ html[data-theme=dark] .guide .ezpoints span{color:#4be07f}
 <main class="wrap" id="main"></main>
 
 <section class="wrap"><div class="contactcard"><div class="ctext"><h3>投稿 / 交流</h3></div><button class="contactbtn" onclick="openWechat()">关注公众号</button></div></section>
-<section class="wrap"><div class="msgcard"><div class="msghead"><h3>留言板</h3><a class="contactbtn" style="text-decoration:none" href="https://aviqss8kms2.feishu.cn/share/base/form/shrcnU8K0Nh7C82mln8vTv2vKPg" target="_blank" rel="noopener">写留言</a></div><div id="msglist"><div class="msgempty">还没有留言，来写第一条吧</div></div></div></section>
+<section class="wrap"><div class="msgcard"><div class="msghead"><h3>留言板</h3><a class="contactbtn" style="text-decoration:none" href="https://aviqss8kms2.feishu.cn/share/base/form/shrcnU8K0Nh7C82mln8vTv2vKPg" target="_blank" rel="noopener">写留言</a></div><div id="msglist"><div class="msgempty">想要什么软件请留言</div></div></div></section>
 <button id="topbtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 顶部</button>
 <footer class="wrap">
   <p>免责声明：本站为 iOS 工具与应用分享，仅供学习交流，版权归原作者所有，请支持正版；下载后请于 24 小时内删除，使用风险自担，如有侵权请联系删除。</p>
@@ -247,7 +247,7 @@ function renderNav(){
 function renderMessages(){
   const box=document.querySelector("#msglist");if(!box)return;
   const ms=DATA.messages||[];
-  box.innerHTML=ms.length?ms.map(m=>`<div class="msg"><b>${esc(m.name)}</b><p>${esc(m.content)}</p></div>`).join(""):`<div class="msgempty">还没有留言，来写第一条吧</div>`;
+  box.innerHTML=ms.length?ms.map(m=>`<div class="msg"><b>${esc(m.name)}</b><p>${esc(m.content)}</p></div>`).join(""):`<div class="msgempty">想要什么软件请留言</div>`;
 }
 function render(){renderMessages();
   renderNav();
@@ -257,7 +257,7 @@ function render(){renderMessages();
     const list=sortedApps(filtered(apps));
     main.innerHTML=`
     <section class="hero"><h1>iOS 实用应用精选</h1><p>签名工具、实用小技巧，极客阿见帮你整理好了</p>
-      <div class="search"><span>⌕</span><input id="q" placeholder="搜索应用" value="${esc(query)}" oninput="setQuery(this.value,this)" oncompositionstart="composing=true" oncompositionend="composing=false;setQuery(this.value,this)"></div>
+      <div class="search"><span>⌕</span><input id="q" placeholder="这里可以搜主播视频同款软件" value="${esc(query)}" oninput="setQuery(this.value,this)" oncompositionstart="composing=true" oncompositionend="composing=false;setQuery(this.value,this)"></div>
     </section>
     <a class="fancard" href="https://v.douyin.com/JE3XNSVsbwo/" target="_blank" rel="noopener">
       <img class="avatar" src="avatar.jpg" alt="极客阿见">
