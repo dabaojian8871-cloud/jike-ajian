@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-26T15:06:37.187663+00:00",
+  "updatedAt": "2026-12-26T15:53:49.455326+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
     "影音娱乐",
-    "插件",
-    "纯净砸壳",
-    "自签"
+    "游戏",
+    "纯净砸壳"
   ],
   "videoTutorials": {},
   "apps": [
@@ -49,7 +48,7 @@
     {
       "id": "ezsign",
       "name": "EZSign",
-      "category": "自签",
+      "category": "实用工具",
       "subtitle": "内置免费软件源的签名工具",
       "version": "",
       "icon": "",
@@ -85,19 +84,21 @@
     {
       "id": "facet",
       "name": "Facet",
-      "category": "插件",
+      "category": "实用工具",
       "subtitle": "改钱包卡面、图标角标和状态栏",
       "version": "0.2.6",
-      "icon": "",
-      "description": "仅支持 iOS 26.0–27.4 beta 和巨魔设备",
-      "downloadUrl": "",
+      "icon": "icons/facet.png",
+      "description": "Facet 是 iPhone 个性化工具：改钱包卡面、应用图标角标、状态栏样式，还能细调液态玻璃效果，隔空投送去 10 分钟限制。需 iOS 26 以上或巨魔设备，自签安装。仅供学习交流。",
+      "downloadUrl": "https://drive.uc.cn/s/f2ab57bde8684?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
       "videoTutorial": "",
-      "installMethods": [],
+      "installMethods": [
+        "自签"
+      ],
       "hot": 0,
-      "updatedAt": ""
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "instagram",
@@ -119,38 +120,42 @@
       "updatedAt": "2026-12-26"
     },
     {
-      "id": "roam-control",
-      "name": "Roam Control",
+      "id": "mloc",
+      "name": "MLoc",
       "category": "实用工具",
-      "subtitle": "iPhone 定位工具",
-      "version": "",
-      "icon": "",
-      "description": "",
-      "downloadUrl": "",
+      "subtitle": "iPhone 虚拟定位工具",
+      "version": "1.4",
+      "icon": "icons/mloc.png",
+      "description": "MLoc 虚拟定位工具。仅支持 iOS 26.0 – 27.3；需要付费证书，不支持 ID 签/LiveContainer；需要跟着悬浮窗操作关闭定位才能生效。仅供学习交流，请勿用于违规打卡等用途。",
+      "downloadUrl": "https://drive.uc.cn/s/f4d1607bb4624?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
       "videoTutorial": "",
-      "installMethods": [],
+      "installMethods": [
+        "稳定版自签"
+      ],
       "hot": 0,
-      "updatedAt": ""
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "samae",
       "name": "Samae",
-      "category": "插件",
+      "category": "实用工具",
       "subtitle": "整套图标主题和动态壁纸",
-      "version": "",
-      "icon": "",
-      "description": "",
-      "downloadUrl": "",
+      "version": "2.7.1",
+      "icon": "icons/samae.png",
+      "description": "Samae 是 iPhone 个性化工具：一键换整套图标主题、动态壁纸，还能改钱包卡面和状态栏。需 iOS 26 以上，自签安装（签名需 App Group 权限，建议稳定版证书）。仅供学习交流。",
+      "downloadUrl": "https://drive.uc.cn/s/37a81a21bae44?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
       "videoTutorial": "",
-      "installMethods": [],
+      "installMethods": [
+        "自签"
+      ],
       "hot": 0,
-      "updatedAt": ""
+      "updatedAt": "2026-12-26"
     },
     {
       "id": "shadowrocket",
@@ -212,7 +217,7 @@
     {
       "id": "reczz28pNJ4az4ea",
       "name": "全能签",
-      "category": "自签",
+      "category": "实用工具",
       "subtitle": "内置免费版证书的签名工具",
       "version": "",
       "icon": "",
@@ -248,7 +253,7 @@
     {
       "id": "reczz28pNJ4az4nz",
       "name": "小白签",
-      "category": "自签",
+      "category": "实用工具",
       "subtitle": "内置免费版证书的签名工具",
       "version": "",
       "icon": "",
@@ -355,9 +360,28 @@
       "updatedAt": ""
     },
     {
+      "id": "reczz28qEUZfDJnd",
+      "name": "植物大战僵尸杂交版",
+      "category": "游戏",
+      "subtitle": "植物大战僵尸杂交版",
+      "version": "0.35.0.0",
+      "icon": "icons/reczz28qEUZfDJnd.png",
+      "description": "植物大战僵尸杂交版，各种植物和僵尸杂交出的新玩法。自签安装。仅供学习交流，版权归原作者所有。",
+      "downloadUrl": "https://drive.uc.cn/s/ad5b6143fdb84?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-26"
+    },
+    {
       "id": "reczz28pNJ4az4jU",
       "name": "轻松签",
-      "category": "自签",
+      "category": "实用工具",
       "subtitle": "内置免费版证书的签名工具",
       "version": "",
       "icon": "",
