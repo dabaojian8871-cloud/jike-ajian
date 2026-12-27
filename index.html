@@ -391,6 +391,11 @@ function toggleSave(id){
   localStorage.setItem("jike-saved",JSON.stringify([...saved]));
   openApp(id);renderNav();
 }
+function requestUpdate(id){
+  const a=findApp(id);if(!a)return;
+  const url="https://aviqss8kms2.feishu.cn/share/base/form/shrcnsZDdEi2F6bHAokiQfJYBvf?prefill_"+encodeURIComponent("软件名称")+"="+encodeURIComponent(a.name)+"&prefill_"+encodeURIComponent("当前版本")+"="+encodeURIComponent(a.version||"");
+  window.open(url,"_blank");
+}
 function openApp(id){
   const a=findApp(id);if(!a)return;
   const same=(DATA.apps||[]).filter(x=>x.category===a.category&&x.id!==a.id).slice(0,4);
@@ -400,6 +405,7 @@ function openApp(id){
     <button class="btn-primary" onclick="getApp('${esc(a.id)}')">获取</button>
     <button class="btn-ghost" onclick="toggleSave('${esc(a.id)}')">${saved.has(a.id)?"取消收藏":"收藏"}</button>
     <button class="btn-ghost" onclick="openInstallGuide('${esc(a.id)}')">安装教程</button>
+    <button class="btn-ghost" onclick="requestUpdate('${esc(a.id)}')">求更新</button>
   </div>
   <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
   <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
