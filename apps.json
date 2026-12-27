@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:31:01.599815+00:00",
+  "updatedAt": "2026-12-27T16:07:00.337113+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -44,6 +44,25 @@
       "installMethods": [],
       "hot": 0,
       "updatedAt": ""
+    },
+    {
+      "id": "beecount",
+      "name": "BeeCount 蜜蜂记账",
+      "category": "实用工具",
+      "subtitle": "个人记账",
+      "version": "4.3.1",
+      "icon": "icons/beecount.png",
+      "description": "开源个人记账应用，记收支、看统计。iOS 15.5+，未签名包自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/a302e36021e14?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "ezsign",
@@ -120,6 +139,25 @@
       "updatedAt": "2026-12-27"
     },
     {
+      "id": "gopeed",
+      "name": "Gopeed",
+      "category": "实用工具",
+      "subtitle": "多协议下载管理器",
+      "version": "2.0.0",
+      "icon": "icons/gopeed.png",
+      "description": "支持 HTTP、BitTorrent、磁力、HLS、FTP 与 ed2k 的下载工具，手机上也能下种子和磁力链接。iOS 14+，自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/64c5e6d1aee14?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "id": "instagram",
       "name": "Instagram",
       "category": "纯净砸壳",
@@ -139,6 +177,44 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "id": "kazumi",
+      "name": "Kazumi",
+      "category": "影音娱乐",
+      "subtitle": "动漫追番播放",
+      "version": "2.5.1",
+      "icon": "icons/kazumi.png",
+      "description": "基于自定义规则的番剧采集应用，支持流媒体在线观看、弹幕和 Anime4K 实时超分辨率。iOS 15+，未签名包自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/9aef93935a734?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "livecontainer",
+      "name": "LiveContainer",
+      "category": "实用工具",
+      "subtitle": "侧载应用容器",
+      "version": "3.8.0",
+      "icon": "icons/livecontainer.png",
+      "description": "只用一个应用和一个 App ID 就能装下大量侧载应用，支持多版本并存，省签名名额；部分被运行的应用可能需要 JIT。iOS 15+，自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/7b4ee5c1d9f64?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "id": "mloc",
       "name": "MLoc",
       "category": "实用工具",
@@ -156,6 +232,63 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "neriplayer",
+      "name": "NeriPlayer",
+      "category": "影音娱乐",
+      "subtitle": "网易云+B站音乐播放器",
+      "version": "1.0.0",
+      "icon": "icons/neriplayer.png",
+      "description": "聚合网易云与 B站音源的音乐播放器，更适合中文用户。iOS 18+，预览版，未签名包自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/620dc8a846fa4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "piliplus",
+      "name": "PiliPlus",
+      "category": "影音娱乐",
+      "subtitle": "B站第三方客户端",
+      "version": "2.2.2",
+      "icon": "icons/piliplus.png",
+      "description": "Flutter 开发的跨平台哔哩哔哩第三方客户端，界面干净、功能全。iOS 15+，自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/d89ef39f3b884?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "saber",
+      "name": "Saber",
+      "category": "实用工具",
+      "subtitle": "手写笔记",
+      "version": "1.38.0",
+      "icon": "icons/saber.png",
+      "description": "开源手写与笔记应用，适合记笔记、涂鸦和标注，iPad 上配笔更好用。iOS 15+，自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/35a8b9b47b2c4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "samae",
@@ -194,6 +327,44 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "simpmusic",
+      "name": "SimpMusic",
+      "category": "影音娱乐",
+      "subtitle": "YouTube Music 客户端",
+      "version": "2.9.0",
+      "icon": "icons/simpmusic.png",
+      "description": "以 YouTube Music 为后端的跨平台音乐应用，无广告。iOS 16+，未签名包自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/3c234626869c4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "spotube",
+      "name": "Spotube",
+      "category": "影音娱乐",
+      "subtitle": "开源音乐播放器",
+      "version": "6.3.0",
+      "icon": "icons/spotube.png",
+      "description": "跨平台开源音乐流媒体客户端，支持插件扩展，可自由获取和播放音乐。iOS 15+，自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/e1a3747f2ced4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "tiktok",
