@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:44:38.335301+00:00",
+  "updatedAt": "2026-12-27T13:10:18.870389+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -180,10 +180,10 @@
       "id": "shadowrocket",
       "name": "Shadowrocket",
       "category": "实用工具",
-      "subtitle": "小火箭，已移除弹窗插件",
+      "subtitle": "vpn回环工具",
       "version": "2.2.93",
       "icon": "icons/shadowrocket.png",
-      "description": "Shadowrocket 小火箭，已移除弹窗插件，自签安装。仅供学习交流，请遵守当地法律法规。",
+      "description": "Shadowrocket，自签安装。仅供学习交流，请遵守当地法律法规。",
       "downloadUrl": "https://drive.uc.cn/s/2ef54befa9914?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
