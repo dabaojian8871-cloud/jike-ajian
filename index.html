@@ -96,6 +96,8 @@ footer{margin-top:44px;color:var(--muted);font-size:12px;line-height:1.8;border-
 .route{background:var(--surface2);border-radius:14px;padding:13px 15px;margin-top:9px;font-size:14px;line-height:1.6}
 .route b{display:block;margin-bottom:2px}
 .close{float:right;background:var(--surface2);border:0;color:var(--muted);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:15px}
+.favbtn{float:right;margin-right:8px;background:var(--surface2);border:0;color:var(--muted);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:17px;line-height:1}
+.favbtn.on{color:#f5a623}
 .toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);background:var(--text);color:var(--bg);padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:40;max-width:88vw;text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%)}
 .tut{display:flex;align-items:center;gap:13px;background:var(--surface2);border-radius:15px;padding:15px;margin-top:10px;cursor:pointer}
@@ -399,11 +401,10 @@ function requestUpdate(id){
 function openApp(id){
   const a=findApp(id);if(!a)return;
   const same=(DATA.apps||[]).filter(x=>x.category===a.category&&x.id!==a.id).slice(0,4);
-  $("#modal").innerHTML=`<button class="close" onclick="closeModal()">✕</button>
+  $("#modal").innerHTML=`<button class="close" onclick="closeModal()">✕</button><button class="favbtn${saved.has(a.id)?" on":""}" title="${saved.has(a.id)?"取消收藏":"收藏"}" aria-label="${saved.has(a.id)?"取消收藏":"收藏"}" onclick="toggleSave('${esc(a.id)}')">${saved.has(a.id)?"★":"☆"}</button>
   <div class="head">${iconHtml(a,"lg")}<div><h2>${esc(a.name)}</h2><div class="cat">${esc(a.category)}</div><div class="sub">${esc(a.subtitle)}</div></div></div>
   <div class="actions">
     <button class="btn-primary" onclick="getApp('${esc(a.id)}')">获取</button>
-    <button class="btn-ghost" onclick="toggleSave('${esc(a.id)}')">${saved.has(a.id)?"取消收藏":"收藏"}</button>
     <button class="btn-ghost" onclick="openInstallGuide('${esc(a.id)}')">安装教程</button>
     <button class="btn-ghost" onclick="requestUpdate('${esc(a.id)}')">求更新</button>
   </div>
