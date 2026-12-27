@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:53:49.455326+00:00",
+  "updatedAt": "2026-12-27T12:44:38.335301+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -66,7 +66,7 @@
       "id": "facebook",
       "name": "Facebook",
       "category": "纯净砸壳",
-      "subtitle": "Facebook 纯净砸壳版",
+      "subtitle": "社交",
       "version": "590.1.0",
       "icon": "icons/facebook.png",
       "description": "Facebook 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
@@ -101,10 +101,29 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "id": "gestaltedit",
+      "name": "GestaltEdit",
+      "category": "实用工具",
+      "subtitle": "iOS 27 MobileGestalt 编辑工具",
+      "version": "3.0.4",
+      "icon": "icons/gestaltedit.png",
+      "description": "在 iPhone/iPad 上直接编辑 MobileGestalt，预设可调灵动岛、显示、iPad 功能等，也可搜索修改单个字段；自动备份、可恢复。仅支持 iOS/iPadOS 27.0+，需开启开发者模式，签名需带 App Group 权限，改系统配置前先备份。",
+      "downloadUrl": "https://drive.uc.cn/s/82899ddf40724?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
+    },
+    {
       "id": "instagram",
       "name": "Instagram",
       "category": "纯净砸壳",
-      "subtitle": "Instagram 纯净砸壳版",
+      "subtitle": "图片社交",
       "version": "458.0.0",
       "icon": "icons/instagram.png",
       "description": "Instagram 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
@@ -180,7 +199,7 @@
       "id": "tiktok",
       "name": "TikTok",
       "category": "纯净砸壳",
-      "subtitle": "TikTok 纯净砸壳版",
+      "subtitle": "短视频",
       "version": "48.1.0",
       "icon": "icons/tiktok.png",
       "description": "TikTok 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
@@ -199,7 +218,7 @@
       "id": "youtube",
       "name": "YouTube",
       "category": "纯净砸壳",
-      "subtitle": "YouTube 纯净砸壳版",
+      "subtitle": "在线视频",
       "version": "21.49.5",
       "icon": "icons/youtube.png",
       "description": "YouTube 纯净砸壳版，自签安装。用签名工具签名后安装即可，登录自己的账号使用。仅供学习交流。",
@@ -213,6 +232,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "ipadn",
+      "name": "iPadn",
+      "category": "实用工具",
+      "subtitle": "应用降级与砸壳工具",
+      "version": "2.3.5",
+      "icon": "icons/ipadn.png",
+      "description": "登录 Apple ID 后搜索、下载自己拥有的 App，支持历史版本和已下架应用降级安装，专业模式可解密砸壳；支持 iOS/iPadOS 16+。原生安装保留数据需配对文件和回环，iOS 27 起可在本机配对。",
+      "downloadUrl": "https://drive.uc.cn/s/30e5e3f377674?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "reczz28pNJ4az4ea",
