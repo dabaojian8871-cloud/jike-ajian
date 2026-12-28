@@ -392,6 +392,7 @@ function toggleSave(id){
   saved.has(id)?saved.delete(id):saved.add(id);
   localStorage.setItem("jike-saved",JSON.stringify([...saved]));
   openApp(id);renderNav();
+  toast(saved.has(id)?"已收藏":"已取消收藏");
 }
 function requestUpdate(id){
   const a=findApp(id);if(!a)return;
