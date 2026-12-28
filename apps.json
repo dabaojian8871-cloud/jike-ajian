@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:20:39.373341+00:00",
+  "updatedAt": "2026-12-28T13:28:19.212236+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -27,6 +27,25 @@
       ],
       "hot": 1,
       "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "airbeep",
+      "name": "AirBeep",
+      "category": "实用工具",
+      "subtitle": "消掉通话录音提示音",
+      "version": "3.0.8",
+      "icon": "icons/airbeep.png",
+      "description": "应用介绍：AirBeep 是开源免费工具，消掉 iPhone 通话录音时自动播报的提示音。v3.0 起不用配对文件、不用电脑，在手机上直接用；不挑证书，自签可用。支持 iOS/iPadOS 26.0–27.3，需开启 iCloud 云盘。\n使用方法：1. 先在 iPhone 设置里开启 iCloud 云盘（文件 App 的 iCloud 云盘也要开）。2. 用签名工具签名安装 AirBeep，打开后打开静音开关即可；需要防止系统恢复提示音时，可再打开锁定缓存。3. 卸载 AirBeep 前一定要先解锁缓存。注意：通话录音请遵守录音告知和当地法规。",
+      "downloadUrl": "https://drive.uc.cn/s/b496d05ea2a04?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "beecount",
@@ -369,6 +388,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "sidekite",
+      "name": "SideKite",
+      "category": "实用工具",
+      "subtitle": "手机端ID签与自动续签",
+      "version": "2.3.2",
+      "icon": "icons/sidekite.png",
+      "description": "应用介绍：SideKite 是 iPhone 上的 ID 签与续签工具，配合 LiveContainer 等应用可在手机端自动续签，解决免费签名 7 天到期、要连电脑续签的痛点。新版免回环、免 Wi-Fi 配对，有网就能用 ID 签，包括续签、ID 签安装和应用管理。自签安装。\n使用方法：1. 用签名工具把 SideKite 签名安装到 iPhone，打开后按提示登录自己的 Apple ID。2. 在应用里选择要续签的应用，或导入 IPA 用 ID 签安装。3. 开启自动续签后，临近到期时保持联网即可在手机上续签，不用连电脑。注意：请使用自己的 Apple ID 并保管好账号；免费 ID 签名有效期和应用数量以苹果规则为准。",
+      "downloadUrl": "https://drive.uc.cn/s/1f4b589fae974?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "simpmusic",
