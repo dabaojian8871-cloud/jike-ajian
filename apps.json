@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:07:00.337113+00:00",
+  "updatedAt": "2026-12-28T10:10:43.456913+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -27,23 +27,6 @@
       ],
       "hot": 1,
       "updatedAt": "2026-12-24"
-    },
-    {
-      "id": "altload",
-      "name": "AltLoad",
-      "category": "实用工具",
-      "subtitle": "自己给自己续签,小组件看剩余天数",
-      "version": "3.0.0",
-      "icon": "",
-      "description": "",
-      "downloadUrl": "",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [],
-      "hot": 0,
-      "updatedAt": ""
     },
     {
       "id": "beecount",
@@ -196,6 +179,25 @@
       "updatedAt": "2026-12-27"
     },
     {
+      "id": "kelivo",
+      "name": "Kelivo",
+      "category": "实用工具",
+      "subtitle": "AI 聊天客户端",
+      "version": "1.3.10",
+      "icon": "icons/kelivo.png",
+      "description": "多模型 AI 聊天客户端，填自己的 API 就能用各家模型，数据存在本地。iOS 15+，自签安装。",
+      "downloadUrl": "https://drive.uc.cn/s/c891ce1143ca4",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-28"
+    },
+    {
       "id": "livecontainer",
       "name": "LiveContainer",
       "category": "实用工具",
@@ -270,6 +272,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "pure-live",
+      "name": "Pure Live",
+      "category": "巨魔专用",
+      "subtitle": "多平台直播聚合",
+      "version": "3.1.19",
+      "icon": "icons/pure-live.png",
+      "description": "聚合多个直播平台的观看应用，一个应用看各平台直播。巨魔包，用巨魔安装。",
+      "downloadUrl": "https://drive.uc.cn/s/75c5deb3ecb04",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "巨魔安装"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-28"
     },
     {
       "id": "saber",
@@ -550,23 +571,6 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
-    },
-    {
-      "id": "reczz28pNJ4az56J",
-      "name": "果多",
-      "category": "影音娱乐",
-      "subtitle": "短剧应用,支持投屏和电视联动",
-      "version": "2.0",
-      "icon": "",
-      "description": "",
-      "downloadUrl": "",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [],
-      "hot": 0,
-      "updatedAt": ""
     },
     {
       "id": "reczz28qEUZfDJnd",
