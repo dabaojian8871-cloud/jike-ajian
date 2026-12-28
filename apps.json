@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T11:24:11.708458+00:00",
+  "updatedAt": "2026-12-28T12:04:47.034969+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -48,23 +48,6 @@
       "updatedAt": "2026-12-27"
     },
     {
-      "id": "ezsign",
-      "name": "EZSign",
-      "category": "实用工具",
-      "subtitle": "内置免费软件源的签名工具",
-      "version": "",
-      "icon": "",
-      "description": "",
-      "downloadUrl": "",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [],
-      "hot": 0,
-      "updatedAt": ""
-    },
-    {
       "id": "facebook",
       "name": "Facebook",
       "category": "纯净砸壳",
@@ -101,6 +84,44 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "filzajailed",
+      "name": "FilzaJailed",
+      "category": "实用工具",
+      "subtitle": "文件管理",
+      "version": "27_3.4",
+      "icon": "icons/filzajailed.png",
+      "description": "支持 App 目录写入，可以修改微信深色图标。自签安装。",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
+      "id": "forceduo",
+      "name": "ForceDuo",
+      "category": "实用工具",
+      "subtitle": "折叠屏全屏适配",
+      "version": "2.1",
+      "icon": "icons/forceduo.png",
+      "description": "用于 iPhone Duo（折叠屏）上强制旧 App 使用较新 SDK，避免回退到 iPad 界面，实现更好的自适应全屏显示。支持 iOS 27.0 至 27.3 RC，自签安装。",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": ""
     },
     {
       "id": "gestaltedit",
@@ -426,6 +447,25 @@
       "updatedAt": "2026-12-26"
     },
     {
+      "id": "ibox",
+      "name": "iBox",
+      "category": "影音娱乐",
+      "subtitle": "观影应用",
+      "version": "2.5.2",
+      "icon": "icons/ibox.png",
+      "description": "观影应用，自签安装。",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": ""
+    },
+    {
       "id": "ipadn",
       "name": "iPadn",
       "category": "实用工具",
@@ -446,18 +486,20 @@
     },
     {
       "id": "reczz28pNJ4az4ea",
-      "name": "全能签",
-      "category": "实用工具",
-      "subtitle": "内置免费版证书的签名工具",
-      "version": "",
-      "icon": "",
-      "description": "",
+      "name": "动漫共和国",
+      "category": "影音娱乐",
+      "subtitle": "动漫观看平台",
+      "version": "1.0.1",
+      "icon": "icons/reczz28pNJ4az4ea.png",
+      "description": "专为动漫爱好者打造的在线观看与互动平台，只支持 QQ 邮箱注册。自签安装。",
       "downloadUrl": "",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
       "videoTutorial": "",
-      "installMethods": [],
+      "installMethods": [
+        "自签"
+      ],
       "hot": 0,
       "updatedAt": ""
     },
@@ -479,40 +521,6 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
-    },
-    {
-      "id": "reczz28pNJ4az4nz",
-      "name": "小白签",
-      "category": "实用工具",
-      "subtitle": "内置免费版证书的签名工具",
-      "version": "",
-      "icon": "",
-      "description": "",
-      "downloadUrl": "",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [],
-      "hot": 0,
-      "updatedAt": ""
-    },
-    {
-      "id": "reczz28pNJ4az4rV",
-      "name": "巨魔",
-      "category": "巨魔专用",
-      "subtitle": "TrollStore 巨魔安装方式",
-      "version": "",
-      "icon": "",
-      "description": "",
-      "downloadUrl": "",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [],
-      "hot": 0,
-      "updatedAt": ""
     },
     {
       "id": "reczz28pnxjzLJin",
@@ -592,19 +600,21 @@
       "updatedAt": "2026-12-26"
     },
     {
-      "id": "reczz28pNJ4az4jU",
-      "name": "轻松签",
+      "id": "reczz28pNJ4az4ZN",
+      "name": "液态玻璃助手",
       "category": "实用工具",
-      "subtitle": "内置免费版证书的签名工具",
-      "version": "",
-      "icon": "",
-      "description": "",
-      "downloadUrl": "",
+      "subtitle": "微信/QQ液态玻璃效果",
+      "version": "1.0.1",
+      "icon": "icons/reczz28pNJ4az4ZN.png",
+      "description": "给微信、QQ 等应用加上液态玻璃效果。需要稳定版证书签名，最高支持 iOS 27.3；签名时第二行 Bundle Identifier 需修改为证书 ID，并开启 iCloud 云盘。",
+      "downloadUrl": "https://drive.uc.cn/s/7af994e6219b4?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
       "videoTutorial": "",
-      "installMethods": [],
+      "installMethods": [
+        "稳定版自签"
+      ],
       "hot": 0,
       "updatedAt": ""
     },
