@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:17:18.362762+00:00",
+  "updatedAt": "2026-12-28T12:20:39.373341+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -574,8 +574,7 @@
       "tutorialText": "",
       "videoTutorial": "",
       "installMethods": [
-        "自签",
-        "稳定版自签"
+        "自签"
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
@@ -613,7 +612,7 @@
       "tutorialText": "",
       "videoTutorial": "",
       "installMethods": [
-        "稳定版自签"
+        "自签"
       ],
       "hot": 0,
       "updatedAt": "2026-12-28"
@@ -632,8 +631,7 @@
       "tutorialText": "",
       "videoTutorial": "",
       "installMethods": [
-        "自签",
-        "稳定版自签"
+        "自签"
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
