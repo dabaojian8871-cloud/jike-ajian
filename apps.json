@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:10:43.456913+00:00",
+  "updatedAt": "2026-12-28T11:24:11.708458+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -14,9 +14,9 @@
       "name": "果多",
       "category": "影音娱乐",
       "subtitle": "一款短剧app",
-      "version": "2.2",
+      "version": "2.3",
       "icon": "icons/reczz28pNJ4az4Qc.png",
-      "description": "用自签工具，选择EZsign免费版，安装好EZsign后，在自带软件源内，下载果多，并签名安装。",
+      "description": "果多 2.3 · 演职员主页 · 关注作者 · 左侧弹幕\n\n详情页\n- 新增演职员表，点演员或 AI 剧角色，看个人主页和全部作品\n- 新增作者主页；作者、演员、角色都能直接关注（需登录）\n- 看过的集变成浅灰色\n\n弹幕\n- 横屏看竖屏剧时，弹幕放在画面左侧，不挡画面；也可以改回横飞\n- 「透明度」改叫「不透明度」",
       "downloadUrl": "",
       "tutorialUrl": "http://www.baidu.com",
       "tutorialType": "文字教程",
@@ -577,7 +577,7 @@
       "name": "植物大战僵尸杂交版",
       "category": "游戏",
       "subtitle": "植物大战僵尸杂交版",
-      "version": "0.35.0.0",
+      "version": "0.35.1.0",
       "icon": "icons/reczz28qEUZfDJnd.png",
       "description": "植物大战僵尸杂交版，各种植物和僵尸杂交出的新玩法。自签安装。仅供学习交流，版权归原作者所有。",
       "downloadUrl": "https://drive.uc.cn/s/ad5b6143fdb84?public=1",
