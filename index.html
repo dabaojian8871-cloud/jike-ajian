@@ -213,7 +213,9 @@ let DATA=FALLBACK, tab="featured", query="", sort="recent", currentCat=null, cur
 let saved=new Set(JSON.parse(localStorage.getItem("jike-saved")||"[]"));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+function descHtml(s){let t=String(s||"").trim();if(!t.startsWith("应用介绍："))t="应用介绍："+t;let h=esc(t);h=h.replace(/^应用介绍：/,"<strong>应用介绍：</strong>");h=h.replace(/\s*使用方法：/,"
+
+<strong>使用方法：</strong>");return h}function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
 function iconHtml(app,cls=""){
   if(app.icon) return `<img class="appicon ${cls}" src="${esc(app.icon)}?v=${esc((DATA.updatedAt||"").slice(0,16))}" alt="${esc(app.name)}">`;
   let h=0;for(const c of app.name)h=(h*31+c.codePointAt(0))%997;
