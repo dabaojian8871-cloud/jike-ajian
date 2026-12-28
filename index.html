@@ -209,7 +209,7 @@ const TUTORIALS=[
  ["证书说明","免费版证书和付费证书有什么区别"],
  ["签名工具怎么选","6 款工具各自适合谁"]];
 const GRADIENTS=[["#0a84ff","#5e5ce6"],["#ff6482","#bf5af2"],["#30d158","#0a84ff"],["#ff9f0a","#ff375f"],["#64d2ff","#0a84ff"],["#ffd60a","#ff9f0a"],["#bf5af2","#5e5ce6"],["#32ade6","#30d158"]];
-let DATA=FALLBACK, tab="featured", query="", sort="hot", currentCat=null, currentTopic=null, page=1;const PAGE_SIZE=10;
+let DATA=FALLBACK, tab="featured", query="", sort="recent", currentCat=null, currentTopic=null, page=1;const PAGE_SIZE=10;
 let saved=new Set(JSON.parse(localStorage.getItem("jike-saved")||"[]"));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -412,7 +412,7 @@ function openApp(id){
   <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
   <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
   <div><b>${(a.installMethods&&a.installMethods.length)?esc(a.installMethods.join("、")):"—"}</b><span>安装方式</span></div></div>
-  <div class="introbox"><h3>应用介绍和使用方法</h3><p class="desc">${esc(a.description||a.subtitle)}</p></div>
+  <div class="introbox"><h3>应用介绍和使用方法</h3><p class="desc">${descHtml(a.description||a.subtitle)}</p></div>
   ${(a.installMethods&&a.installMethods.length)?`<div class="tagrow"><span class="taglabel">安装方式</span>${a.installMethods.map(m=>`<span class="tag">${esc(m)}</span>`).join("")}</div>`:""}
   ${same.length?`<h3>同类推荐</h3><div class="grid">${same.map(cardHtml).join("")}</div>`:""}`;
   $("#modalbg").classList.add("open");
