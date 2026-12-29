@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:27:26.099319+00:00",
+  "updatedAt": "2026-12-29T13:52:15.834124+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -718,10 +718,10 @@
       "name": "液态玻璃助手",
       "category": "实用工具",
       "subtitle": "微信/QQ液态玻璃效果",
-      "version": "1.0.1",
+      "version": "1.0.6",
       "icon": "icons/reczz28pNJ4az4ZN.png",
-      "description": "给微信、QQ 等应用加上液态玻璃效果。需要稳定版证书签名，最高支持 iOS 27.3；签名时第二行 Bundle Identifier 需修改为证书 ID，并开启 iCloud 云盘。\n使用方法：签名时第二行 Bundle Identifier 改为证书 ID 并开启 iCloud 云盘，用稳定版证书签名安装；打开后选择微信、QQ 等应用开启液态玻璃效果。最高支持 iOS 27.3。",
-      "downloadUrl": "https://drive.uc.cn/s/7af994e6219b4?public=1",
+      "description": "应用介绍：液态玻璃助手（LiquidGlassHelper）给直板 iPhone 开启常用应用的液态玻璃界面，支持微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok，不注入、不重签目标应用、不越狱，只改应用本地的实验/灰度配置。本次更新到 1.0.6，增强微博和小红书稳定性。仅适用于 iOS 26.0–27.3 的直板 iPhone，需要稳定版证书自签；它依赖系统漏洞并会改写应用本地数据，风险自担，仅供学习交流。\n使用方法：1. 自签安装后打开助手，首次如提示选择访问文件夹，按提示在「文件」里选一个文件夹即可。2. 先把要开启液态玻璃的应用彻底退出（从后台上划清掉），目标应用建议更新到最新版并登录过。3. 回到助手，打开微信、QQ 或「更多应用」里对应应用的开关。4. 重新打开该应用查看效果；想还原时关掉对应开关即可。",
+      "downloadUrl": "https://drive.uc.cn/s/c9132191a4e34?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
@@ -730,7 +730,7 @@
         "自签"
       ],
       "hot": 0,
-      "updatedAt": "2026-12-28"
+      "updatedAt": "2026-12-29"
     },
     {
       "id": "reczz28q9GaQZZLT",
