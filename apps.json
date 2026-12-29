@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:12:32.618587+00:00",
+  "updatedAt": "2026-12-29T09:27:26.099319+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -543,6 +543,25 @@
       "updatedAt": "2026-12-27"
     },
     {
+      "id": "iphone18promax",
+      "name": "iPhone18ProMax截图带壳",
+      "category": "快捷指令",
+      "subtitle": "iPhone 18 Pro Max 截图套壳",
+      "version": "",
+      "icon": "icons/iphone18promax.png",
+      "description": "iPhone18ProMax截图带壳，专为 iPhone 18 Pro Max 截图套壳的快捷指令。把手机截图一键套上 iPhone 18 Pro Max 真机边框，套好的图发朋友圈、做图文都好看。无需自签、无需证书，添加指令就能用，不用下载素材包，国内网络也能直接用。使用方法：点「获取」跳转 iCloud 添加页，点「添加快捷指令」；添加后运行指令，选择要套壳的截图（不要裁剪原图），自动套上 iPhone 18 Pro Max 边框并保存到相册。",
+      "downloadUrl": "https://www.icloud.com/shortcuts/3a20e652b6704e3ab7bcadebfcd6bc77",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "快捷指令"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-29"
+    },
+    {
       "id": "reczz28pNJ4az4ea",
       "name": "动漫共和国",
       "category": "影音娱乐",
@@ -655,25 +674,6 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
-    },
-    {
-      "id": "reczz28rJC34py0x",
-      "name": "截图带壳",
-      "category": "快捷指令",
-      "subtitle": "截图套真机壳",
-      "version": "4.2.0",
-      "icon": "icons/reczz28rJC34py0x.png",
-      "description": "截图带壳 4.2.0，MacStories 出品的截图套壳快捷指令。把 iPhone、iPad、Apple Watch 截图自动套上官方真机边框，支持 iPhone 18 Pro / Pro Max 等新机型和多种机身配色，套好的图是透明底 PNG，发朋友圈、做图文都好看。无需自签、无需证书，添加指令就能用。使用方法：点「获取」跳转 iCloud 添加页，点「添加快捷指令」；第一次运行会提示下载边框素材包（约 50MB），点确认后自动下载到 iCloud 云盘「快捷指令」文件夹，无需手动导入，之后离线也能用；运行时选择要套壳的截图（不要裁剪原图），自动识别机型套壳并保存到相册。注意 iCloud 空间不足时首次下载可能失败。",
-      "downloadUrl": "https://www.icloud.com/shortcuts/16dadf32400c4cd395efdd33752be353",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "快捷指令"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-29"
     },
     {
       "id": "reczz28q9ISP1ILd",
