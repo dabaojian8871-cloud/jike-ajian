@@ -213,7 +213,7 @@ let DATA=FALLBACK, tab="featured", query="", sort="recent", currentCat=null, cur
 let saved=new Set(JSON.parse(localStorage.getItem("jike-saved")||"[]"));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function descHtml(s){let t=String(s||"").trim();if(!t.startsWith("应用介绍："))t="应用介绍："+t;let h=esc(t);h=h.replace(/^应用介绍：/,"<strong>应用介绍：</strong>");h=h.replace(/\s*使用方法：/,String.fromCharCode(10,10)+"<strong>使用方法：</strong>");return h}function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+function introBoxesHtml(s){let t=String(s||"").trim();let intro=t,usage="";const i=t.indexOf("使用方法：");if(i>=0){intro=t.slice(0,i).trim();usage=t.slice(i+5).trim()}intro=intro.replace(/^应用介绍：/,"").trim();let h=`<div class="introbox"><h3>应用介绍</h3><p class="desc">${esc(intro)}</p></div>`;if(usage)h+=`<div class="introbox"><h3>使用方法</h3><p class="desc">${esc(usage)}</p></div>`;return h}function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
 function iconHtml(app,cls=""){
   if(app.icon) return `<img class="appicon ${cls}" src="${esc(app.icon)}?v=${esc((DATA.updatedAt||"").slice(0,16))}" alt="${esc(app.name)}">`;
   let h=0;for(const c of app.name)h=(h*31+c.codePointAt(0))%997;
@@ -412,8 +412,7 @@ function openApp(id){
   <div class="kv"><div><b>${esc(a.version?"v"+a.version:"—")}</b><span>版本</span></div>
   <div><b>${esc(a.updatedAt||"—")}</b><span>更新时间</span></div>
   <div><b>${(a.installMethods&&a.installMethods.length)?esc(a.installMethods.join("、")):"—"}</b><span>安装方式</span></div></div>
-  <div class="introbox"><h3>应用介绍和使用方法</h3><p class="desc">${descHtml(a.description||a.subtitle)}</p></div>
-  ${(a.installMethods&&a.installMethods.length)?`<div class="tagrow"><span class="taglabel">安装方式</span>${a.installMethods.map(m=>`<span class="tag">${esc(m)}</span>`).join("")}</div>`:""}
+  ${introBoxesHtml(a.description||a.subtitle)}
   ${same.length?`<h3>同类推荐</h3><div class="grid">${same.map(cardHtml).join("")}</div>`:""}`;
   $("#modalbg").classList.add("open");
 }
