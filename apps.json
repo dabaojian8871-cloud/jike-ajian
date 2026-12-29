@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:44:07.611295+00:00",
+  "updatedAt": "2026-12-29T06:57:49.686654+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -295,6 +295,25 @@
       "updatedAt": "2026-12-27"
     },
     {
+      "id": "pandatv",
+      "name": "PandaTv",
+      "category": "影音娱乐",
+      "subtitle": "电影电视剧多线路播放",
+      "version": "1.2.20",
+      "icon": "icons/pandatv.png",
+      "description": "应用介绍：PandaTv（Panda）是开源跨平台看剧影视客户端，iPhone/iPad 可用，内置多条播放线路，打开就能浏览电影、电视剧，支持搜索、选集、多线路切换和弹幕。iOS 15.0+，未签名 IPA 需自签安装，无需注册账号，收藏和观看进度保存在本机。\n使用方法：用签名工具签名安装后打开，在首页选电影或电视剧，或搜索片名，点开选集即可播放；播放卡顿时可在播放页切换线路。内置线路开箱可用，不用自己导入片源。片源为第三方服务，可用性以实际为准，不要点击片源里的可疑广告或填写个人信息。",
+      "downloadUrl": "https://drive.uc.cn/s/cd5c6127bed04?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-29"
+    },
+    {
       "id": "piliplus",
       "name": "PiliPlus",
       "category": "影音娱乐",
@@ -559,6 +578,44 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "reczz28rDJUir0RI",
+      "name": "多多朗读",
+      "category": "实用工具",
+      "subtitle": "小说阅读与语音朗读",
+      "version": "1.4.4",
+      "icon": "icons/reczz28rDJUir0RI.png",
+      "description": "应用介绍：多多朗读是中文小说阅读器，支持语音朗读、书架管理和阅读进度保存。内置 9 个实测可用书源，首次启动自动导入。iOS 15.0+，未签名 IPA 需自签安装。\n使用方法：用签名工具签名安装后打开，首次启动会自动导入内置书源；搜索书名或作者，找到后一键抓取整本存入书架，再打开阅读或朗读。也支持导入 Legado 书源 JSON。",
+      "downloadUrl": "https://drive.uc.cn/s/1a18dfef742d4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "reczz28rDCtYutc1",
+      "name": "小果影视",
+      "category": "影音娱乐",
+      "subtitle": "电影电视剧影视播放",
+      "version": "2.0.6",
+      "icon": "icons/reczz28rDCtYutc1.png",
+      "description": "应用介绍：小果影视是多端影视应用，iPhone/iPad 可用，安装包内置红果站源，打开就能浏览和观看影视内容，支持发现、追剧、搜索和观看记录。iOS 15.5+，未签名 IPA 需自签安装。\n使用方法：用签名工具签名安装后打开，在发现页选分类或搜索片名，点开选集即可观看；追剧和观看记录在应用内查看。内置站源开箱可用，不用自己找片源。项目仍在开发中，更新时数据可能丢失，重要记录请留意备份。",
+      "downloadUrl": "https://drive.uc.cn/s/974904d37bfa4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-29"
     },
     {
       "id": "reczz28pnxjzLJin",
