@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:17:16.558291+00:00",
+  "updatedAt": "2026-12-30T21:20:20.208675+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -277,14 +277,14 @@
       "updatedAt": "2026-12-26"
     },
     {
-      "id": "mydouyin",
-      "name": "MyDouyin",
+      "id": "musicdl",
+      "name": "MusicDL",
       "category": "影音娱乐",
-      "subtitle": "多平台视频短剧小说聚合",
-      "version": "0.4.23",
-      "icon": "icons/mydouyin.png",
-      "description": "应用介绍：MyDouyin 是中文十合一客户端，集成抖音、红果短剧、TikTok、哔哩哔哩、YouTube、人人视频、TVBox 影视、番茄小说、四平台聚合直播、喜马拉雅。iOS 15.0+，未签名 IPA 需自签安装。TVBox 影视模式不内置片源，需自己配置订阅源；番茄小说只读免费章节；插件市场和第三方插件请自行确认，不要安装来源不明的插件。\n使用方法：用签名工具签名安装后打开，在首页切换平台使用；TVBox 模式需自己添加订阅源后才能看影视；番茄小说选书读免费章节。第三方服务可用性以实际为准，不要在不明页面填写个人信息。",
-      "downloadUrl": "https://drive.uc.cn/s/8361dafeb8984?public=1",
+      "subtitle": "多平台音乐搜索与下载",
+      "version": "1.1.13",
+      "icon": "icons/musicdl.png",
+      "description": "应用介绍：MusicDL 是开源多平台音乐搜索工具，中文界面，聚合网易云、QQ、酷狗、Bilibili、汽水音乐等多个平台，可搜单曲、歌单、专辑和排行榜，支持在线播放与下载到本机。iOS 13.0+，未签名 IPA 需自签安装。下载请只保存自己有权使用的内容，尊重版权。\n使用方法：用签名工具签名安装后打开，搜索歌名或歌手，选平台结果在线播放；需要保存时点下载，歌曲默认存到「文件」App → 我的 iPhone → MusicDL → Downloads。各平台可用性和音质以实际为准。",
+      "downloadUrl": "https://drive.uc.cn/s/b9700e9dd4534?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
@@ -293,7 +293,26 @@
         "自签"
       ],
       "hot": 0,
-      "updatedAt": "2026-12-30"
+      "updatedAt": "2026-12-31"
+    },
+    {
+      "id": "mydouyin",
+      "name": "MyDouyin",
+      "category": "影音娱乐",
+      "subtitle": "多平台视频短剧小说聚合",
+      "version": "0.4.24",
+      "icon": "icons/mydouyin.png",
+      "description": "应用介绍：MyDouyin 是中文十合一客户端，集成抖音、红果短剧、TikTok、哔哩哔哩、YouTube、人人视频、TVBox 影视、番茄小说、四平台聚合直播、喜马拉雅。iOS 15.0+，未签名 IPA 需自签安装。TVBox 影视模式不内置片源，需自己配置订阅源；番茄小说只读免费章节；插件市场和第三方插件请自行确认，不要安装来源不明的插件。\n使用方法：用签名工具签名安装后打开，在首页切换平台使用；TVBox 模式需自己添加订阅源后才能看影视；番茄小说选书读免费章节。第三方服务可用性以实际为准，不要在不明页面填写个人信息。",
+      "downloadUrl": "https://drive.uc.cn/s/8b0b120bc7514?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-31"
     },
     {
       "id": "neriplayer",
