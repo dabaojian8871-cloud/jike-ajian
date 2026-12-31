@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:12:23.568245+00:00",
+  "updatedAt": "2026-12-31T06:20:24.630865+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -332,6 +332,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "ppsspp",
+      "name": "PPSSPP",
+      "category": "游戏",
+      "subtitle": "PSP 游戏模拟器，iPhone 上玩 PSP 游戏",
+      "version": "2.0.2",
+      "icon": "icons/ppsspp.png",
+      "description": "应用介绍：PPSSPP 是 PSP 游戏模拟器，在 iPhone 上直接运行 PSP 游戏，画面可高清渲染，支持存档、即时存档和虚拟按键，也可连接手柄。最低 iOS 15.0，未签名 IPA 需自签安装。游戏镜像需自己准备，模拟器本身不带游戏。\n使用方法：签名安装后，把自己的 PSP 游戏镜像（ISO/CSO）导入 PPSSPP，在游戏列表里点开即可游玩；常用设置里可调渲染分辨率、帧率和虚拟按键布局，游玩中可用即时存档随时保存进度。镜像来源请自行确认合法，未实测的游戏兼容性以实际运行为准。",
+      "downloadUrl": "https://drive.uc.cn/s/278f110e7eb34?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2026-12-31"
     },
     {
       "id": "pandatv",
