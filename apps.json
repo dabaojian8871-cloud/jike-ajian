@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:57:56.253426+00:00",
+  "updatedAt": "2026-12-31T18:06:13.219821+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -28,6 +28,139 @@
       ],
       "hot": 1,
       "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "reczz28pNJ4az4ZN",
+      "name": "液态玻璃助手",
+      "category": "实用工具",
+      "subtitle": "微信/QQ液态玻璃效果",
+      "version": "1.0.6",
+      "icon": "icons/reczz28pNJ4az4ZN.png",
+      "description": "应用介绍：液态玻璃助手（LiquidGlassHelper）给直板 iPhone 开启常用应用的液态玻璃界面，支持微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok，不注入、不重签目标应用、不越狱，只改应用本地的实验/灰度配置。本次更新到 1.0.6，增强微博和小红书稳定性。仅适用于 iOS 26.0–27.3 的直板 iPhone，需要稳定版证书自签；它依赖系统漏洞并会改写应用本地数据，风险自担，仅供学习交流。\n使用方法：1. 自签安装后打开助手，首次如提示选择访问文件夹，按提示在「文件」里选一个文件夹即可。2. 先把要开启液态玻璃的应用彻底退出（从后台上划清掉），目标应用建议更新到最新版并登录过。3. 回到助手，打开微信、QQ 或「更多应用」里对应应用的开关。4. 重新打开该应用查看效果；想还原时关掉对应开关即可。",
+      "downloadUrl": "https://drive.uc.cn/s/c9132191a4e34?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 2,
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "reczz28pNJ4az4ea",
+      "name": "动漫共和国",
+      "category": "影音娱乐",
+      "subtitle": "动漫观看平台",
+      "version": "1.0.1",
+      "icon": "icons/reczz28pNJ4az4ea.png",
+      "description": "专为动漫爱好者打造的在线观看与互动平台，只支持 QQ 邮箱注册。自签安装。使用方法：从 EZSign 免费软件源下载签名安装后打开，用 QQ 邮箱注册登录后选动漫观看。无获取链接，点获取会弹 EZSign 提示卡。",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 3,
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "ibox",
+      "name": "iBox",
+      "category": "影音娱乐",
+      "subtitle": "观影应用",
+      "version": "2.5.2",
+      "icon": "icons/ibox.png",
+      "description": "观影应用，自签安装。使用方法：从 EZSign 免费软件源下载签名安装后打开，选影片即可观看。无获取链接，点获取会弹 EZSign 提示卡，按提示装签名工具后在软件源里找。",
+      "downloadUrl": "",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 4,
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "reczz28qDguxFeUe",
+      "name": "回环工具",
+      "category": "实用工具",
+      "subtitle": "本地回环，配合签名工具用",
+      "version": "1.3.0",
+      "icon": "icons/reczz28qDguxFeUe.png",
+      "description": "回环工具（LocalDevVPN），在手机本地建回环连接，配合签名工具给自己签名续签用。自签安装。仅供学习交流。使用方法：签名安装后打开并开启回环连接，再打开签名工具进行签名/续签；用完可关闭回环。配合签名工具使用，单独打开不能装应用。",
+      "downloadUrl": "https://drive.uc.cn/s/603ab78385894?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 5,
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "iphone18promax",
+      "name": "iPhone18ProMax截图带壳",
+      "category": "快捷指令",
+      "subtitle": "iPhone 18 Pro Max 截图套壳",
+      "version": "",
+      "icon": "icons/iphone18promax.png",
+      "description": "iPhone18ProMax截图带壳，专为 iPhone 18 Pro Max 截图套壳的快捷指令。把手机截图一键套上 iPhone 18 Pro Max 真机边框，套好的图发朋友圈、做图文都好看。无需自签、无需证书，添加指令就能用，不用下载素材包，国内网络也能直接用。使用方法：点「获取」跳转 iCloud 添加页，点「添加快捷指令」；添加后运行指令，选择要套壳的截图（不要裁剪原图），自动套上 iPhone 18 Pro Max 边框并保存到相册。",
+      "downloadUrl": "https://www.icloud.com/shortcuts/3a20e652b6704e3ab7bcadebfcd6bc77",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "快捷指令"
+      ],
+      "hot": 6,
+      "updatedAt": "2026-12-29"
+    },
+    {
+      "id": "reczz28rVfXhbg0x",
+      "name": "玻璃大王",
+      "category": "实用工具",
+      "subtitle": "多应用液态玻璃界面",
+      "version": "1.2.2",
+      "icon": "icons/reczz28rVfXhbg0x.png",
+      "description": "应用介绍：玻璃大王可给微信、QQ、X、微博、淘宝、京东、小红书、哔哩哔哩、TikTok、YouTube、企业微信、Facebook、Instagram、Messenger 等应用开启液态玻璃界面。要求 iOS 26.0+，自签安装。系统升级后可能失效。\n使用方法：用签名工具签名安装后打开，在应用内选择要开启液态玻璃界面的应用，按提示操作；改前建议记下原设置。仅支持 iOS 26.0+，出现异常可关闭对应开关或卸载恢复。",
+      "downloadUrl": "https://drive.uc.cn/s/4a7620ac3f2c4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 7,
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ipadn",
+      "name": "iPadn",
+      "category": "实用工具",
+      "subtitle": "应用降级与砸壳工具",
+      "version": "2.3.5",
+      "icon": "icons/ipadn.png",
+      "description": "登录 Apple ID 后搜索、下载自己拥有的 App，支持历史版本和已下架应用降级安装，专业模式可解密砸壳；支持 iOS/iPadOS 16+。原生安装保留数据需配对文件和回环，iOS 27 起可在本机配对。使用方法：签名安装后打开，登录自己的 Apple ID 搜索已购应用，可下载历史版本或已下架应用降级安装。原生安装保留数据需配对文件和回环，iOS 27 起可在本机配对；账号请使用自己的并保管好。",
+      "downloadUrl": "https://drive.uc.cn/s/30e5e3f377674?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 8,
+      "updatedAt": "2026-12-27"
     },
     {
       "id": "airbeep",
@@ -619,101 +752,6 @@
       "updatedAt": "2026-12-26"
     },
     {
-      "id": "ibox",
-      "name": "iBox",
-      "category": "影音娱乐",
-      "subtitle": "观影应用",
-      "version": "2.5.2",
-      "icon": "icons/ibox.png",
-      "description": "观影应用，自签安装。使用方法：从 EZSign 免费软件源下载签名安装后打开，选影片即可观看。无获取链接，点获取会弹 EZSign 提示卡，按提示装签名工具后在软件源里找。",
-      "downloadUrl": "",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-28"
-    },
-    {
-      "id": "ipadn",
-      "name": "iPadn",
-      "category": "实用工具",
-      "subtitle": "应用降级与砸壳工具",
-      "version": "2.3.5",
-      "icon": "icons/ipadn.png",
-      "description": "登录 Apple ID 后搜索、下载自己拥有的 App，支持历史版本和已下架应用降级安装，专业模式可解密砸壳；支持 iOS/iPadOS 16+。原生安装保留数据需配对文件和回环，iOS 27 起可在本机配对。使用方法：签名安装后打开，登录自己的 Apple ID 搜索已购应用，可下载历史版本或已下架应用降级安装。原生安装保留数据需配对文件和回环，iOS 27 起可在本机配对；账号请使用自己的并保管好。",
-      "downloadUrl": "https://drive.uc.cn/s/30e5e3f377674?public=1",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-27"
-    },
-    {
-      "id": "iphone18promax",
-      "name": "iPhone18ProMax截图带壳",
-      "category": "快捷指令",
-      "subtitle": "iPhone 18 Pro Max 截图套壳",
-      "version": "",
-      "icon": "icons/iphone18promax.png",
-      "description": "iPhone18ProMax截图带壳，专为 iPhone 18 Pro Max 截图套壳的快捷指令。把手机截图一键套上 iPhone 18 Pro Max 真机边框，套好的图发朋友圈、做图文都好看。无需自签、无需证书，添加指令就能用，不用下载素材包，国内网络也能直接用。使用方法：点「获取」跳转 iCloud 添加页，点「添加快捷指令」；添加后运行指令，选择要套壳的截图（不要裁剪原图），自动套上 iPhone 18 Pro Max 边框并保存到相册。",
-      "downloadUrl": "https://www.icloud.com/shortcuts/3a20e652b6704e3ab7bcadebfcd6bc77",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "快捷指令"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-29"
-    },
-    {
-      "id": "reczz28pNJ4az4ea",
-      "name": "动漫共和国",
-      "category": "影音娱乐",
-      "subtitle": "动漫观看平台",
-      "version": "1.0.1",
-      "icon": "icons/reczz28pNJ4az4ea.png",
-      "description": "专为动漫爱好者打造的在线观看与互动平台，只支持 QQ 邮箱注册。自签安装。使用方法：从 EZSign 免费软件源下载签名安装后打开，用 QQ 邮箱注册登录后选动漫观看。无获取链接，点获取会弹 EZSign 提示卡。",
-      "downloadUrl": "",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-28"
-    },
-    {
-      "id": "reczz28qDguxFeUe",
-      "name": "回环工具",
-      "category": "实用工具",
-      "subtitle": "本地回环，配合签名工具用",
-      "version": "1.3.0",
-      "icon": "icons/reczz28qDguxFeUe.png",
-      "description": "回环工具（LocalDevVPN），在手机本地建回环连接，配合签名工具给自己签名续签用。自签安装。仅供学习交流。使用方法：签名安装后打开并开启回环连接，再打开签名工具进行签名/续签；用完可关闭回环。配合签名工具使用，单独打开不能装应用。",
-      "downloadUrl": "https://drive.uc.cn/s/603ab78385894?public=1",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-26"
-    },
-    {
       "id": "reczz28rDJUir0RI",
       "name": "多多朗读",
       "category": "实用工具",
@@ -845,44 +883,6 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
-    },
-    {
-      "id": "reczz28pNJ4az4ZN",
-      "name": "液态玻璃助手",
-      "category": "实用工具",
-      "subtitle": "微信/QQ液态玻璃效果",
-      "version": "1.0.6",
-      "icon": "icons/reczz28pNJ4az4ZN.png",
-      "description": "应用介绍：液态玻璃助手（LiquidGlassHelper）给直板 iPhone 开启常用应用的液态玻璃界面，支持微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok，不注入、不重签目标应用、不越狱，只改应用本地的实验/灰度配置。本次更新到 1.0.6，增强微博和小红书稳定性。仅适用于 iOS 26.0–27.3 的直板 iPhone，需要稳定版证书自签；它依赖系统漏洞并会改写应用本地数据，风险自担，仅供学习交流。\n使用方法：1. 自签安装后打开助手，首次如提示选择访问文件夹，按提示在「文件」里选一个文件夹即可。2. 先把要开启液态玻璃的应用彻底退出（从后台上划清掉），目标应用建议更新到最新版并登录过。3. 回到助手，打开微信、QQ 或「更多应用」里对应应用的开关。4. 重新打开该应用查看效果；想还原时关掉对应开关即可。",
-      "downloadUrl": "https://drive.uc.cn/s/c9132191a4e34?public=1",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-29"
-    },
-    {
-      "id": "reczz28rVfXhbg0x",
-      "name": "玻璃大王",
-      "category": "实用工具",
-      "subtitle": "多应用液态玻璃界面",
-      "version": "1.2.2",
-      "icon": "icons/reczz28rVfXhbg0x.png",
-      "description": "应用介绍：玻璃大王可给微信、QQ、X、微博、淘宝、京东、小红书、哔哩哔哩、TikTok、YouTube、企业微信、Facebook、Instagram、Messenger 等应用开启液态玻璃界面。要求 iOS 26.0+，自签安装。系统升级后可能失效。\n使用方法：用签名工具签名安装后打开，在应用内选择要开启液态玻璃界面的应用，按提示操作；改前建议记下原设置。仅支持 iOS 26.0+，出现异常可关闭对应开关或卸载恢复。",
-      "downloadUrl": "https://drive.uc.cn/s/4a7620ac3f2c4?public=1",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2026-12-30"
     },
     {
       "id": "reczz28q9GaQZZLT",
