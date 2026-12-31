@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:25:20.232453+00:00",
+  "updatedAt": "2026-12-31T17:57:56.253426+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -180,6 +180,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-27"
+    },
+    {
+      "id": "grok",
+      "name": "Grok",
+      "category": "实用工具",
+      "subtitle": "xAI 的 AI 助手，问答生图",
+      "version": "1.1.87",
+      "icon": "icons/grok.png",
+      "description": "应用介绍：Grok 是 xAI 出的 AI 助手应用，能实时问答、生成图片、上传图片让它分析，回答风格直接。需要 iOS 17 以上，登录账号后使用。使用方法：用签名工具自签安装，打开后登录账号即可使用；生图和图片分析在对话里直接发指令或点图片按钮。",
+      "downloadUrl": "https://drive.uc.cn/s/850a4429918b4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "instagram",
