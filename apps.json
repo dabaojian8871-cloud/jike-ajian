@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:06:13.219821+00:00",
+  "updatedAt": "2027-01-01T01:58:35.862550+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -180,6 +180,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "altload",
+      "name": "AltLoad",
+      "category": "实用工具",
+      "subtitle": "手机上装 IPA，自己续签",
+      "version": "3.3.0",
+      "icon": "",
+      "description": "应用介绍：AltLoad 能在 iPhone 上直接安装 AltStore、SideStore、LiveContainer 和任意 IPA，装之前可改名换图标看权限，自己给自己续签，桌面小组件看剩余天数。支持 iOS 17.4 以上，iOS 27 全程不用电脑，低版本需先导入配对文件。使用方法：下载 IPA 自签安装，打开后用自己的 Apple ID 登录（建议小号），iOS 27 在应用内配对，低版本先在电脑生成配对文件导入；在安装页选要装的应用或导入 IPA；免费账号7天续签、最多同时装3个，只从官方仓库下载。",
+      "downloadUrl": "https://drive.uc.cn/s/82c3cd073ce74?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "beecount",
@@ -750,6 +769,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "jinsb",
+      "name": "jinsb",
+      "category": "实用工具",
+      "subtitle": "免越狱插件加载器，状态栏网速悬浮窗",
+      "version": "2.3.2",
+      "icon": "icons/jinsb.png",
+      "description": "应用介绍：jinsb 是开源免越狱插件加载器，内置19个插件：状态栏网速、日期常显、悬浮窗分屏、图标主题、剪贴板历史、翻页特效等，还能给 YouTube、Facebook、X、TikTok 单独加增强。仅支持 iOS 27.0–27.2.1，其他系统不要装。使用方法：下载 IPA 用签名工具自签安装（必须保留 arm64e，不能放进 LiveContainer 运行），打开应用在插件页打开想要的开关即可；插件源页可添加第三方插件源。系统升级前先确认作者是否适配新版本。",
+      "downloadUrl": "https://drive.uc.cn/s/1d8102b3b71c4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "reczz28rDJUir0RI",
