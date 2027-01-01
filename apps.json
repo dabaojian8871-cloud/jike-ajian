@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:15:40.896906+00:00",
+  "updatedAt": "2027-01-01T11:58:31.074743+00:00",
   "categories": [
     "壁纸",
     "实用工具",
@@ -229,6 +229,25 @@
       "icon": "icons/camlo.png",
       "description": "应用介绍：Camlo（开幕）是免越狱动态锁屏壁纸工具，中英文双语。可以创作和预览动态锁屏壁纸，导出 .tendies 壁纸包。支持 iOS 26–27.3 beta 1，27.3 beta 2 起直写已被封堵。使用方法：本软件需要 App Group 权限，没有这个权限只能创作、预览和导出壁纸包，没法一键直写到锁屏。装好打开选模板或导入视频，生成后按提示应用，再到系统壁纸设置里选用。系统升级后可能失效，操作前建议先备份。",
       "downloadUrl": "https://drive.uc.cn/s/0b720f7861bb4?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "cloudn",
+      "name": "Cloudn",
+      "category": "实用工具",
+      "subtitle": "网盘视频解析下载，本地解析无广告",
+      "version": "1.4.2",
+      "icon": "icons/cloudn.png",
+      "description": "应用介绍：Cloudn是开源免费的网盘与视频解析下载工具，粘贴夸克、百度、阿里、115、UC等网盘分享链接，或抖音、B站等视频链接、磁力链接，即可在手机本地解析下载。无广告、无服务器，解析全在手机完成，登录凭证只存系统钥匙串。支持iOS 17及以上。使用方法：自签安装后打开，复制链接App自动识别剪贴板，粘贴后点解析，选择文件开始下载；部分网盘需先登录自己的账号；下载文件在文件App的Cloudn文件夹，可存相册或移到iCloud。",
+      "downloadUrl": "https://drive.uc.cn/s/0957422461774?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
