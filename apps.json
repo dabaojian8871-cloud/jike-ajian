@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:06:31.733538+00:00",
+  "updatedAt": "2027-01-01T12:22:00.208523+00:00",
   "categories": [
     "壁纸",
     "实用工具",
@@ -295,6 +295,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "feather",
+      "name": "Feather",
+      "category": "实用工具",
+      "subtitle": "手机上签名安装IPA",
+      "version": "2.10.0",
+      "icon": "icons/feather.png",
+      "description": "应用介绍：Feather是iOS签名安装工具，可在手机上导入证书签名安装IPA，管理已签应用。使用方法：自签安装后导入自己的证书和描述文件，选择IPA签名安装；免费证书7天需续签。",
+      "downloadUrl": "https://drive.uc.cn/s/a3a64df02af54?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "filzajailed",
