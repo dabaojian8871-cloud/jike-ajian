@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:58:35.862550+00:00",
+  "updatedAt": "2027-01-01T02:04:32.842313+00:00",
   "categories": [
     "实用工具",
     "巨魔专用",
@@ -187,7 +187,7 @@
       "category": "实用工具",
       "subtitle": "手机上装 IPA，自己续签",
       "version": "3.3.0",
-      "icon": "",
+      "icon": "icons/altload.png",
       "description": "应用介绍：AltLoad 能在 iPhone 上直接安装 AltStore、SideStore、LiveContainer 和任意 IPA，装之前可改名换图标看权限，自己给自己续签，桌面小组件看剩余天数。支持 iOS 17.4 以上，iOS 27 全程不用电脑，低版本需先导入配对文件。使用方法：下载 IPA 自签安装，打开后用自己的 Apple ID 登录（建议小号），iOS 27 在应用内配对，低版本先在电脑生成配对文件导入；在安装页选要装的应用或导入 IPA；免费账号7天续签、最多同时装3个，只从官方仓库下载。",
       "downloadUrl": "https://drive.uc.cn/s/82c3cd073ce74?public=1",
       "tutorialUrl": "",
