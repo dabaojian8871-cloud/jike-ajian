@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:22:00.208523+00:00",
+  "updatedAt": "2027-01-01T16:10:24.293940+00:00",
   "categories": [
     "壁纸",
     "实用工具",
@@ -9,7 +9,9 @@
     "游戏",
     "纯净砸壳"
   ],
-  "videoTutorials": {},
+  "videoTutorials": {
+    "1": "https://dabaojian8871-cloud.github.io/jike-ajian/trollstore-install-ipa.mp4"
+  },
   "apps": [
     {
       "id": "reczz28pNJ4az4Qc",
@@ -650,7 +652,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
-      "videoTutorial": "",
+      "videoTutorial": "1",
       "installMethods": [
         "巨魔安装"
       ],
@@ -935,7 +937,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
-      "videoTutorial": "",
+      "videoTutorial": "1",
       "installMethods": [
         "巨魔安装"
       ],
@@ -954,7 +956,7 @@
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
-      "videoTutorial": "",
+      "videoTutorial": "1",
       "installMethods": [
         "巨魔安装"
       ],
