@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:58:31.074743+00:00",
+  "updatedAt": "2027-01-01T12:06:31.733538+00:00",
   "categories": [
     "壁纸",
     "实用工具",
@@ -998,6 +998,25 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
+    },
+    {
+      "id": "5ga",
+      "name": "运营商5GA助手",
+      "category": "实用工具",
+      "subtitle": "iPhone开5G/5GA运营商助手",
+      "version": "1.5.0",
+      "icon": "icons/5ga.png",
+      "description": "应用介绍：运营商5GA助手是iPhone运营商5G/5GA参数配置工具，项目iphone18promax5ga，作者biglod，仓库https://github.com/biglod/iphone18promax5ga 。iPhone 17系列与美版18 Pro Max完整模式，iPhone 14/15/16高通兼容模式，移动联通电信广电可用，纯本地运行，写入前自动备份可恢复。16e、Air、18 Pro、13及更早不支持，有锁机仍需卡贴或解锁环境。支持iOS 15及以上。\n使用方法：自签安装后打开，按机型和运营商选择配置，写入前确认备份，写入后按提示重启或开关飞行模式；出现无服务先恢复备份。改系统运营商配置有风险，操作前想清楚。",
+      "downloadUrl": "https://drive.uc.cn/s/105a227791284?public=1",
+      "tutorialUrl": "",
+      "tutorialType": "",
+      "tutorialText": "",
+      "videoTutorial": "",
+      "installMethods": [
+        "自签"
+      ],
+      "hot": 0,
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "reczz28q9GaQZZLT",
