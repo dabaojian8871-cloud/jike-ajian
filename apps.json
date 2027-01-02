@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:29:36.209808+00:00",
+  "updatedAt": "2027-01-02T01:19:37.608912+00:00",
   "categories": [
     "壁纸",
     "实用工具",
@@ -1038,25 +1038,6 @@
       ],
       "hot": 0,
       "updatedAt": "2026-12-26"
-    },
-    {
-      "id": "reczz28siUxDBVJw",
-      "name": "瘟疫公司",
-      "category": "游戏",
-      "subtitle": "病原体扩散全球策略游戏",
-      "version": "1.28.2",
-      "icon": "icons/reczz28siUxDBVJw.png",
-      "description": "应用介绍：瘟疫公司，扮演病原体扩散全球的策略游戏。这个包页面写明全部 DLC 解锁、无限 DNA，作弊功能需 iOSGods 账号，没有账号的当普通版玩。自签安装，支持 iOS 13.0+。\n使用方法：签名安装后打开即可游玩；如需开作弊功能，按应用内提示登录 iOSGods 账号。",
-      "downloadUrl": "https://drive.uc.cn/s/07598fd2ce7e4?public=1",
-      "tutorialUrl": "",
-      "tutorialType": "",
-      "tutorialText": "",
-      "videoTutorial": "",
-      "installMethods": [
-        "自签"
-      ],
-      "hot": 0,
-      "updatedAt": "2027-01-02"
     },
     {
       "id": "5ga",
