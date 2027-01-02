@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:57:02.895377+00:00",
+  "updatedAt": "2027-01-02T14:30:09.371921+00:00",
   "categories": [
     "壁纸",
     "实用工具",
@@ -892,10 +892,10 @@
       "name": "jinsb",
       "category": "实用工具",
       "subtitle": "免越狱插件加载器，状态栏网速悬浮窗",
-      "version": "2.3.2",
+      "version": "2.7.0",
       "icon": "icons/jinsb.png",
-      "description": "应用介绍：jinsb 是开源免越狱插件加载器，内置19个插件：状态栏网速、日期常显、悬浮窗分屏、图标主题、剪贴板历史、翻页特效等，还能给 YouTube、Facebook、X、TikTok 单独加增强。仅支持 iOS 27.0–27.2.1，其他系统不要装。使用方法：下载 IPA 用签名工具自签安装（必须保留 arm64e，不能放进 LiveContainer 运行），打开应用在插件页打开想要的开关即可；插件源页可添加第三方插件源。系统升级前先确认作者是否适配新版本。",
-      "downloadUrl": "https://drive.uc.cn/s/1d8102b3b71c4?public=1",
+      "description": "应用介绍：jinsb是开源免越狱插件加载器，内置19个插件：状态栏网速、日期常显、悬浮窗分屏、图标主题、剪贴板历史、翻页特效、字体、键盘样式等，还能给YouTube、Facebook、X、TikTok单独加增强。2.7.0修复键盘插件、剪贴板等问题。仅支持iOS 27.0–27.2.1，其他系统不要装。使用方法：下载IPA用签名工具自签安装（必须保留arm64e，不能放进LiveContainer运行），打开应用在插件页打开想要的开关，点Respring生效；应用插件在Apps页逐个注入。",
+      "downloadUrl": "https://drive.uc.cn/s/dcc390a77e504?public=1",
       "tutorialUrl": "",
       "tutorialType": "",
       "tutorialText": "",
@@ -904,7 +904,7 @@
         "自签"
       ],
       "hot": 0,
-      "updatedAt": "2027-01-01"
+      "updatedAt": "2027-01-02"
     },
     {
       "id": "reczz28rDJUir0RI",
